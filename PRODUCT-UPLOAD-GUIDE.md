@@ -226,22 +226,22 @@ git push origin master:main
 
 | 型号 | 品名 | 一级 group | 二级 parent | 三级 cat | 详情页 |
 |---|---|---|---|---|---|
-| MSD-101 | Ride-On Scrubber Dryer Machine | eq | scrubber-dryer | scrubber-dryer | `msd-101.html` |
-| MSD-102 | 860mm Automatic Ride-On Scrubber Dryer | eq | scrubber-dryer | scrubber-dryer | `msd-102.html` |
+| SD-101 | Ride-On Scrubber Dryer Machine | eq | scrubber-dryer | scrubber-dryer | `sd-101.html` |
+| SD-102 | 860mm Automatic Ride-On Scrubber Dryer | eq | scrubber-dryer | scrubber-dryer | `sd-102.html` |
 | PCA-101 | Small Shape of A Caution Board | pl | caution-board | caution-board | `pca-101.html` |
 | PCA-102 | Large Shape of A Caution Board | pl | caution-board | caution-board | `pca-102.html` |
 | PCA-103 | The Shape of A Caution Board | pl | caution-board | caution-board | `pca-103.html` |
 | PCA-104 | Large Upright Caution Board | pl | caution-board | caution-board | `pca-104.html` |
-| AEQ-101 | 154rpm Floor Brush | eq | equipment-accessories | equipment-accessories | `aeq-101.html` |
-| AEQ-102 | 154rpm Carpet Brush | eq | equipment-accessories | equipment-accessories | `aeq-102.html` |
-| AEQ-103 | 154rpm Pad Holder | eq | equipment-accessories | equipment-accessories | `aeq-103.html` |
-| AEQ-104 | 175rpm Floor Brush | eq | equipment-accessories | equipment-accessories | `aeq-104.html` |
-| AEQ-105 | 175rpm Carpet Brush | eq | equipment-accessories | equipment-accessories | `aeq-105.html` |
-| AEQ-106 | 175rpm Pad Holder | eq | equipment-accessories | equipment-accessories | `aeq-106.html` |
-| AEQ-107 | Burnish Plate | eq | equipment-accessories | equipment-accessories | `aeq-107.html` |
-| AEQ-108 | White Floor Pad | eq | equipment-accessories | equipment-accessories | `aeq-108.html` |
-| AEQ-109 | Red Floor Pad | eq | equipment-accessories | equipment-accessories | `aeq-109.html` |
-| AEQ-110 | Black Floor Pad | eq | equipment-accessories | equipment-accessories | `aeq-110.html` |
+| A-101 | 154rpm Floor Brush | eq | equipment-accessories | equipment-accessories | `a-101.html` |
+| A-102 | 154rpm Carpet Brush | eq | equipment-accessories | equipment-accessories | `a-102.html` |
+| A-103 | 154rpm Pad Holder | eq | equipment-accessories | equipment-accessories | `a-103.html` |
+| A-104 | 175rpm Floor Brush | eq | equipment-accessories | equipment-accessories | `a-104.html` |
+| A-105 | 175rpm Carpet Brush | eq | equipment-accessories | equipment-accessories | `a-105.html` |
+| A-106 | 175rpm Pad Holder | eq | equipment-accessories | equipment-accessories | `a-106.html` |
+| A-107 | Burnish Plate | eq | equipment-accessories | equipment-accessories | `a-107.html` |
+| A-108 | White Floor Pad | eq | equipment-accessories | equipment-accessories | `a-108.html` |
+| A-109 | Red Floor Pad | eq | equipment-accessories | equipment-accessories | `a-109.html` |
+| A-110 | Black Floor Pad | eq | equipment-accessories | equipment-accessories | `a-110.html` |
 | PWR-101 | 34L Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-101.html` |
 | PWR-102A | 24L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-102a.html` |
 | PWR-102B | 24L Single Mop Wringer Trolley with Drain Hose | pl | wringer-trolley | wringer-trolley | `pwr-102b.html` |
