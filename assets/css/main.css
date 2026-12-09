@@ -159,14 +159,14 @@ h6 {
 }
 
 .header .logo img {
-  max-height: 54px;
+  max-height: 130px;
   margin-right: 8px;
 }
 
 .header .logo img.brand-logo {
-  height: 54px;
+  height: 130px;
   width: auto;
-  max-height: 54px;
+  max-height: 130px;
   border-radius: 0;
   object-fit: contain;
   margin-right: 10px;
@@ -454,14 +454,14 @@ h6 {
 }
 
 .footer .footer-about .logo img {
-  max-height: 72px;
+  max-height: 150px;
   margin-right: 6px;
 }
 
 .footer .footer-about img.footer-logo {
-  height: 72px;
+  height: 150px;
   width: auto;
-  max-height: 72px;
+  max-height: 150px;
   border-radius: 0;
   object-fit: contain;
   margin-bottom: 22px;
