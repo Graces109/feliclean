@@ -242,18 +242,18 @@ git push origin master:main
 | A-108 | White Floor Pad | eq | equipment-accessories | equipment-accessories | `a-108.html` |
 | A-109 | Red Floor Pad | eq | equipment-accessories | equipment-accessories | `a-109.html` |
 | A-110 | Black Floor Pad | eq | equipment-accessories | equipment-accessories | `a-110.html` |
-| PWR-101 | 34L Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-101.html` |
-| PWR-102A | 24L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-102a.html` |
-| PWR-102B | 24L Single Mop Wringer Trolley with Drain Hose | pl | wringer-trolley | wringer-trolley | `pwr-102b.html` |
-| PWR-103A | 32L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-103a.html` |
-| PWR-103B | 32L Single Mop Wringer Trolley with Drain Hose | pl | wringer-trolley | wringer-trolley | `pwr-103b.html` |
-| PWR-104A | 36L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-104a.html` |
-| PWR-104B | 36L Single Mop Wringer Trolley with Drain Hose | pl | wringer-trolley | wringer-trolley | `pwr-104b.html` |
-| PWR-105A | 20L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-105a.html` |
-| PWR-105B | 20L Single Mop Wringer Trolley with Plastic Castors | pl | wringer-trolley | wringer-trolley | `pwr-105b.html` |
-| PWR-106 | 36L Down-Press Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-106.html` |
-| PWR-107 | 50L Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-107.html` |
-| PWR-108 | 35L/15/4L Down-Press Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `pwr-108.html` |
+| WR-101 | 34L Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-101.html` |
+| WR-102A | 24L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-102a.html` |
+| WR-102B | 24L Single Mop Wringer Trolley with Drain Hose | pl | wringer-trolley | wringer-trolley | `wr-102b.html` |
+| WR-103A | 32L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-103a.html` |
+| WR-103B | 32L Single Mop Wringer Trolley with Drain Hose | pl | wringer-trolley | wringer-trolley | `wr-103b.html` |
+| WR-104A | 36L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-104a.html` |
+| WR-104B | 36L Single Mop Wringer Trolley with Drain Hose | pl | wringer-trolley | wringer-trolley | `wr-104b.html` |
+| WR-105A | 20L Single Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-105a.html` |
+| WR-105B | 20L Single Mop Wringer Trolley with Plastic Castors | pl | wringer-trolley | wringer-trolley | `wr-105b.html` |
+| WR-106 | 36L Down-Press Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-106.html` |
+| WR-107 | 50L Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-107.html` |
+| WR-108 | 35L/15/4L Down-Press Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-108.html` |
 | PST-101 | Round Storage Bin | pl | storage-bin | storage-bin | `pst-101.html` |
 
 ---
