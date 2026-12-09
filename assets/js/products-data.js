@@ -137,6 +137,16 @@ window.FELI_PRODUCTS = [
     cat: "brush-machine",
     parent: "brush-machine"
   },
+  {
+    href: "bu-110.html",
+    img: "assets/img/products/bu-110/bu-110-18-inch-stone-disk-weighing-renewing-machine-white-background.jpg",
+    alt: "18 inch stone floor renewing machine BU-110 with teal green body, white solution tank and 18 inch disc for marble, granite and terrazzo floors",
+    model: "BU-110",
+    name: "18 Inch Stone Disk Weighing Renewing Machine 150rpm Speed",
+    group: "eq",
+    cat: "brush-machine",
+    parent: "brush-machine"
+  },
 
   {
     href: "sd-101.html",
