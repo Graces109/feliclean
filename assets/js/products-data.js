@@ -108,10 +108,10 @@ window.FELI_PRODUCTS = [
     parent: "brush-machine"
   },
   {
-    href: "bu-107.html",
-    img: "assets/img/products/bu-107/bu-107-18-inch-floor-renewing-machine-white-background.jpg",
-    alt: "18 inch floor renewing machine BU-107 with yellow body, white solution tank and 18 inch disc for hotels, malls and warehouses",
-    model: "BU-107",
+    href: "bu-111.html",
+    img: "assets/img/products/bu-111/bu-111-18-inch-floor-renewing-machine-white-background.jpg",
+    alt: "18 inch floor renewing machine BU-111 with yellow body, white solution tank and 18 inch disc for hotels, malls and warehouses",
+    model: "BU-111",
     name: "18 Inch Disk Weighing Renewing Machine 176rpm Speed",
     group: "eq",
     cat: "brush-machine",
@@ -123,6 +123,16 @@ window.FELI_PRODUCTS = [
     alt: "20 inch multi-function brushing machine BU-108 high speed floor polisher with teal base housing and 20 inch base plate on white background",
     model: "BU-108",
     name: "20 Inch Multi-Function Brushing Machine 1500rpm Speed",
+    group: "eq",
+    cat: "brush-machine",
+    parent: "brush-machine"
+  },
+  {
+    href: "bu-109.html",
+    img: "assets/img/products/bu-109/bu-109-17-inch-floor-renewing-machine-white-background.jpg",
+    alt: "17 inch floor renewing machine BU-109 with red handle, white solution tank and 17 inch disc for hotels, malls and warehouses",
+    model: "BU-109",
+    name: "17 Inch Disk Weighing Renewing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
