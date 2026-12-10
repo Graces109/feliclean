@@ -22,7 +22,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-101a/bu-101a-1100w-154rpm-17-inch-multi-functional-brush-machine-white-background.jpg",
     alt: "17 inch multi-function brushing machine BU-101A with red motor drum, white solution tank and 17 inch brush on white background",
     model: "BU-101A",
-    name: "17 Inch Multi-Function Brushing Machine 154rpm Speed",
+    name: "BU-101A 17 Inch Multi-Function Brushing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -32,7 +32,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-101b/bu-101b-15l-multi-functional-brush-machine-white-background.jpg",
     alt: "17 inch multi-function brushing machine BU-101B with 15L solution tank and red motor head on white background",
     model: "BU-101B",
-    name: "17 Inch Multi-Function Brushing Machine 154rpm Speed",
+    name: "BU-101B 17 Inch Multi-Function Brushing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -42,7 +42,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-102a/bu-102a-15l-multi-functional-brush-machine-white-background.jpg",
     alt: "17 inch multi-function brushing machine BU-102A with 15L solution tank, yellow motor head and plastic base plate on white background",
     model: "BU-102A",
-    name: "17 Inch Multi-Function Brushing Machine 154rpm Speed",
+    name: "BU-102A 17 Inch Multi-Function Brushing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -52,7 +52,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-102b/bu-102b-12l-multi-functional-brush-machine-white-background.jpg",
     alt: "17 inch multi-function brushing machine BU-102B with 12L solution tank, yellow motor head and plastic base plate on white background",
     model: "BU-102B",
-    name: "17 Inch Multi-Function Brushing Machine 154rpm Speed",
+    name: "BU-102B 17 Inch Multi-Function Brushing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -62,7 +62,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-103a/bu-103a-8l-multi-functional-brush-machine-white-background.jpg",
     alt: "17 inch multi-function brushing machine BU-103A with 8L solution tank and aluminium base plate on white background",
     model: "BU-103A",
-    name: "17 Inch Multi-Function Brushing Machine 175rpm Speed",
+    name: "BU-103A 17 Inch Multi-Function Brushing Machine 175rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -72,7 +72,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-103b/bu-103b-15l-multi-functional-brush-machine-white-background.jpg",
     alt: "17 inch multi-function brushing machine BU-103B with 15L solution tank and aluminium base plate on white background",
     model: "BU-103B",
-    name: "17 Inch Multi-Function Brushing Machine 175rpm Speed",
+    name: "BU-103B 17 Inch Multi-Function Brushing Machine 175rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -82,7 +82,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-104/bu-104-multi-functional-brush-machine-white-background.jpg",
     alt: "18 inch multi-function brushing machine BU-104 with white solution tank and 18 inch brush deck on white background",
     model: "BU-104",
-    name: "18 Inch Multi-Function Brushing Machine 175rpm Speed",
+    name: "BU-104 18 Inch Multi-Function Brushing Machine 175rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -92,7 +92,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-105/bu-105-8l-multi-functional-brush-machine-white-background.jpg",
     alt: "13 inch multi-function brushing machine BU-105 with 8L solution tank, red T-bar handle and 13 inch brush deck on white background",
     model: "BU-105",
-    name: "13 Inch Multi-Function Brushing Machine 154rpm Speed",
+    name: "BU-105 13 Inch Multi-Function Brushing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -102,7 +102,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-106/bu-106-17-inch-floor-renewing-machine-white-background.jpg",
     alt: "17 inch floor renewing machine BU-106 with green body, white solution tank and 17 inch disc for hotels, malls and warehouses",
     model: "BU-106",
-    name: "17 Inch Disk Weighing Renewing Machine 154rpm Speed",
+    name: "BU-106 17 Inch Disk Weighing Renewing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -112,7 +112,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-111/bu-111-18-inch-floor-renewing-machine-white-background.jpg",
     alt: "18 inch floor renewing machine BU-111 with yellow body, white solution tank and 18 inch disc for hotels, malls and warehouses",
     model: "BU-111",
-    name: "18 Inch Disk Weighing Renewing Machine 176rpm Speed",
+    name: "BU-111 18 Inch Disk Weighing Renewing Machine 176rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -122,7 +122,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-108/bu-108-high-speed-polisher-1800w-1500rpm-20-inch-white-background.jpg",
     alt: "20 inch multi-function brushing machine BU-108 high speed floor polisher with teal base housing and 20 inch base plate on white background",
     model: "BU-108",
-    name: "20 Inch Multi-Function Brushing Machine 1500rpm Speed",
+    name: "BU-108 20 Inch Multi-Function Brushing Machine 1500rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -132,7 +132,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-109/bu-109-17-inch-floor-renewing-machine-white-background.jpg",
     alt: "17 inch floor renewing machine BU-109 with red handle, white solution tank and 17 inch disc for hotels, malls and warehouses",
     model: "BU-109",
-    name: "17 Inch Disk Weighing Renewing Machine 154rpm Speed",
+    name: "BU-109 17 Inch Disk Weighing Renewing Machine 154rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -142,7 +142,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bu-110/bu-110-18-inch-stone-disk-weighing-renewing-machine-white-background.jpg",
     alt: "18 inch stone floor renewing machine BU-110 with teal green body, white solution tank and 18 inch disc for marble, granite and terrazzo floors",
     model: "BU-110",
-    name: "18 Inch Stone Disk Weighing Renewing Machine 150rpm Speed",
+    name: "BU-110 18 Inch Stone Disk Weighing Renewing Machine 150rpm Speed",
     group: "eq",
     cat: "brush-machine",
     parent: "brush-machine"
@@ -153,7 +153,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sd-101/sd-101-600mm-ride-on-scrubber-dryer-white-background.jpg",
     alt: "SD-101 600mm manual ride-on scrubber dryer with white body, red top cover and one 22 inch disc brush",
     model: "SD-101",
-    name: "600mm Manual Ride-On Scrubber Dryer",
+    name: "SD-101 600mm Manual Ride-On Scrubber Dryer",
     group: "eq",
     cat: "scrubber-dryer",
     parent: "scrubber-dryer"
@@ -163,7 +163,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sd-102/sd-102-660mm-auto-manual-ride-on-scrubber-dryer-white-background.jpg",
     alt: "SD-102 660mm auto/manual ride-on scrubber dryer with white body, red top cover and twin 13 inch disc brushes",
     model: "SD-102",
-    name: "660mm Twin-Disc Auto/Manual Ride-On Scrubber",
+    name: "SD-102 660mm Twin-Disc Auto/Manual Ride-On Scrubber",
     group: "eq",
     cat: "scrubber-dryer",
     parent: "scrubber-dryer"
@@ -173,7 +173,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sd-103/sd-103-860mm-ride-on-scrubber-dryer-white-background.jpg",
     alt: "SD-103 860mm ride-on scrubber dryer with white and red body, black seat and twin 16 inch disc brushes",
     model: "SD-103",
-    name: "860mm Twin-Disc Ride-On Scrubber Dryer",
+    name: "SD-103 860mm Twin-Disc Ride-On Scrubber Dryer",
     group: "eq",
     cat: "scrubber-dryer",
     parent: "scrubber-dryer"
@@ -183,7 +183,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sd-104/sd-104-530mm-manual-scrubber-dryer-white-background.jpg",
     alt: "SD-104 530mm manual walk-behind scrubber dryer with grey and red body, one 20 inch disc brush and a red squeegee",
     model: "SD-104",
-    name: "530mm Manual Walk-Behind Scrubber Dryer",
+    name: "SD-104 530mm Manual Walk-Behind Scrubber Dryer",
     group: "eq",
     cat: "scrubber-dryer",
     parent: "scrubber-dryer"
@@ -200,7 +200,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sw-101/sw-101-1050mm-manual-sweeper-white-background.jpg",
     alt: "SW-101 1050mm manual sweeper with grey and black body, black push handle and two rotary side brushes",
     model: "SW-101",
-    name: "1050mm Manual Sweeper",
+    name: "SW-101 1050mm Manual Sweeper",
     group: "eq",
     cat: "sweeping-machine",
     parent: "sweeping-machine"
@@ -210,7 +210,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sw-102/sw-102-450mm-escalator-cleaner-white-background.jpg",
     alt: "SW-102 450mm hand-push escalator cleaner with a beige canvas guard, green top cover, grey front hood and two rear wheels",
     model: "SW-102",
-    name: "450mm Escalator Cleaner",
+    name: "SW-102 450mm Escalator Cleaner",
     group: "eq",
     cat: "sweeping-machine",
     parent: "sweeping-machine"
@@ -220,7 +220,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sw-103/sw-103-electric-driving-dust-push-cart-white-background.jpg",
     alt: "SW-103 electric driving dust push cart in red with rear-view mirrors, a ride-on seat and backrest, front mesh basket, 8-inch solid tyres and two blue dust mops on front and rear linkages",
     model: "SW-103",
-    name: "Electric Driving Dust Push Cart",
+    name: "SW-103 Electric Driving Dust Push Cart",
     group: "eq",
     cat: "sweeping-machine",
     parent: "sweeping-machine"
@@ -230,7 +230,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sw-104/sw-104-high-pressure-car-wash-machine-white-background.jpg",
     alt: "SW-104 high pressure car wash machine, a four-wheel trolley pressure washer in red and black with a brass pump head and a 10 m hose, on a clean white background",
     model: "SW-104",
-    name: "10 Meters High Pressure Car Wash Machine",
+    name: "SW-104 10 Meters High Pressure Car Wash Machine",
     group: "eq",
     cat: "sweeping-machine",
     parent: "sweeping-machine"
@@ -240,7 +240,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sw-105/sw-105-20-meters-high-pressure-car-wash-machine-white-background.jpg",
     alt: "SW-105 20 meters high pressure car wash machine, a four-wheel trolley pressure washer in red and black with a red hose reel on top holding a 20 m hose and a brass pump head, on a clean white background",
     model: "SW-105",
-    name: "20 Meters High Pressure Car Wash Machine",
+    name: "SW-105 20 Meters High Pressure Car Wash Machine",
     group: "eq",
     cat: "sweeping-machine",
     parent: "sweeping-machine"
@@ -250,7 +250,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sw-106/sw-106-driving-type-sweeping-machine-white-background.jpg",
     alt: "SW-106 driving type sweeping machine in blue and black with a canopy, steering wheel, operator seat, two black edge brushes and solid tyres, on a clean white background",
     model: "SW-106",
-    name: "1400mm Sweeping Paths Driving Type Sweeping Machine",
+    name: "SW-106 1400mm Sweeping Paths Driving Type Sweeping Machine",
     group: "eq",
     cat: "sweeping-machine",
     parent: "sweeping-machine"
@@ -260,7 +260,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/sw-107/sw-107-driving-type-sweeping-machine-white-background.jpg",
     alt: "SW-107 driving type sweeping machine in blue and black with a blue canopy, steering wheel, operator seat, rear-view mirror, red chassis skirt, four black rotary edge brushes and solid tyres, on a clean white background",
     model: "SW-107",
-    name: "1950mm Sweeping Paths Driving Type Sweeping Machine",
+    name: "SW-107 1950mm Sweeping Paths Driving Type Sweeping Machine",
     group: "eq",
     cat: "sweeping-machine",
     parent: "sweeping-machine"
@@ -270,7 +270,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/so-101/so-101-sofa-maintainer-foam-brush-and-hose.jpg",
     alt: "SO-101 small sofa maintainer with foam brush head, rotary brush and hose",
     model: "SO-101",
-    name: "Small Sofa Maintainer",
+    name: "SO-101 Small Sofa Maintainer",
     group: "eq",
     cat: "sofa-maintainer",
     parent: "sofa-maintainer"
@@ -280,7 +280,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/so-102/so-102-large-sofa-maintainer-foam-clean-and-dry.jpg",
     alt: "SO-102 large sofa maintainer with hose, brush and dual water tanks",
     model: "SO-102",
-    name: "Large Sofa Maintainer",
+    name: "SO-102 Large Sofa Maintainer",
     group: "eq",
     cat: "sofa-maintainer",
     parent: "sofa-maintainer"
@@ -290,7 +290,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/so-103/so-103-sofa-maintainer-foam-clean-and-dry.jpg",
     alt: "SO-103 commercial sofa maintainer on white background with extraction hose and wand",
     model: "SO-103",
-    name: "Commercial Sofa Maintainer",
+    name: "SO-103 Commercial Sofa Maintainer",
     group: "eq",
     cat: "sofa-maintainer",
     parent: "sofa-maintainer"
@@ -301,7 +301,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/cp-101/cp-101-carpet-washer-stainless-steel-tank.jpg",
     alt: "CP-101 carpet washer with stainless steel tank",
     model: "CP-101",
-    name: "30L/80L Carpet Washer",
+    name: "CP-101 30L/80L Carpet Washer",
     group: "eq",
     cat: "carpet-machine",
     parent: "carpet-machine"
@@ -311,7 +311,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/cp-102/cp-102-carpet-washer-stainless-steel-tank.jpg",
     alt: "CP-102 60L carpet washer with stainless steel tank",
     model: "CP-102",
-    name: "60L Carpet Washer",
+    name: "CP-102 60L Carpet Washer",
     group: "eq",
     cat: "carpet-machine",
     parent: "carpet-machine"
@@ -321,7 +321,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/cp-103/cp-103-carpet-washer-plastic-tank.jpg",
     alt: "CP-103 60L carpet washer with plastic tank body",
     model: "CP-103",
-    name: "60L Carpet Washer (Plastic Tank)",
+    name: "CP-103 60L Carpet Washer (Plastic Tank)",
     group: "eq",
     cat: "carpet-machine",
     parent: "carpet-machine"
@@ -331,7 +331,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/cp-104/cp-104-carpet-washer-main-unit.jpg",
     alt: "CP-104 3-in-1 carpet washer with roller brush and dual suction motors",
     model: "CP-104",
-    name: "3-in-1 Carpet Washer",
+    name: "CP-104 3-in-1 Carpet Washer",
     group: "eq",
     cat: "carpet-machine",
     parent: "carpet-machine"
@@ -341,7 +341,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-101/va-101-backpack-vacuum-cleaner-main-unit.jpg",
     alt: "VA-101 backpack vacuum cleaner with 1000W motor and 3L dust container",
     model: "VA-101",
-    name: "3L Backpack Vacuum Cleaner Silent Type",
+    name: "VA-101 3L Backpack Vacuum Cleaner Silent Type",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -351,7 +351,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ca-101/ca101-07.jpg",
     alt: "CA-101 small shape A caution board, CAUTION WET FLOOR",
     model: "CA-101",
-    name: "Small Shape of A Caution Board",
+    name: "CA-101 Small Shape of A Caution Board",
     group: "pl",
     cat: "caution-board",
     parent: "caution-board"
@@ -361,7 +361,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ca-102/ca102-04.jpg",
     alt: "CA-102 large shape A caution board, CAUTION WET FLOOR",
     model: "CA-102",
-    name: "Large Shape of A Caution Board",
+    name: "CA-102 Large Shape of A Caution Board",
     group: "pl",
     cat: "caution-board",
     parent: "caution-board"
@@ -371,7 +371,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ca-103/ca103-01.jpg",
     alt: "CA-103 The Shape of A caution board, NO PARKING",
     model: "CA-103",
-    name: "The Shape of A Caution Board",
+    name: "CA-103 The Shape of A Caution Board",
     group: "pl",
     cat: "caution-board",
     parent: "caution-board"
@@ -381,7 +381,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ca-104/ca104-01.jpg",
     alt: "CA-104 large upright caution board, Warning Ahead",
     model: "CA-104",
-    name: "Large Upright Caution Board",
+    name: "CA-104 Large Upright Caution Board",
     group: "pl",
     cat: "caution-board",
     parent: "caution-board"
@@ -391,7 +391,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ca-105/ca105-01.jpg",
     alt: "CA-105 small upright caution board, NO SMOKING",
     model: "CA-105",
-    name: "Small Upright Caution Board",
+    name: "CA-105 Small Upright Caution Board",
     group: "pl",
     cat: "caution-board",
     parent: "caution-board"
@@ -402,7 +402,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-102/va-102-5l-backpack-vacuum-cleaner-main-unit.jpg",
     alt: "VA-102 5L backpack vacuum cleaner in blue and black on white background",
     model: "VA-102",
-    name: "5L Backpack Vacuum Cleaner",
+    name: "VA-102 5L Backpack Vacuum Cleaner",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -412,7 +412,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-103/va-103-4.5l-upright-vacuum-cleaner-main-unit.jpg",
     alt: "VA-103 4.5L upright vacuum cleaner in grey and black on white background",
     model: "VA-103",
-    name: "4.5L Upright Vacuum Cleaner",
+    name: "VA-103 4.5L Upright Vacuum Cleaner",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -423,7 +423,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-104/va-104-30l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
     alt: "VA-104 30L wet and dry vacuum cleaner in green on white background",
     model: "VA-104",
-    name: "30L Wet and Dry Vacuum Cleaner",
+    name: "VA-104 30L Wet and Dry Vacuum Cleaner",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -434,7 +434,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-105/va-105-15l-stainless-steel-wet-and-dry-vacuum-cleaner-main-unit.jpg",
     alt: "VA-105 15L stainless steel wet and dry vacuum cleaner on white background",
     model: "VA-105",
-    name: "15L Wet and Dry Vacuum Cleaner with Stainless Steel",
+    name: "VA-105 15L Wet and Dry Vacuum Cleaner with Stainless Steel",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -445,7 +445,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-106/va-106-30l-stainless-steel-wet-and-dry-vacuum-cleaner-main-unit.jpg",
     alt: "VA-106 30L stainless steel wet and dry vacuum cleaner on white background",
     model: "VA-106",
-    name: "30L Wet and Dry Vacuum Cleaner with Stainless Steel",
+    name: "VA-106 30L Wet and Dry Vacuum Cleaner with Stainless Steel",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -456,7 +456,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-108/va-108-80l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
     alt: "VA-108 80L three motor wet and dry vacuum cleaner with stainless steel tank on white background",
     model: "VA-108",
-    name: "80L 3 Motor Wet and Dry Vacuum Cleaner with Stainless Steel",
+    name: "VA-108 80L 3 Motor Wet and Dry Vacuum Cleaner with Stainless Steel",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -467,7 +467,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-109/va-109-90l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
     alt: "VA-109 90L three motor wet and dry vacuum cleaner with plastic tank on white background",
     model: "VA-109",
-    name: "90L 3 Motors Wet and Dry Vacuum Cleaner with Plastic Tank",
+    name: "VA-109 90L 3 Motors Wet and Dry Vacuum Cleaner with Plastic Tank",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -478,7 +478,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/va-110/va-110-ultra-quiet-dry-vacuum-cleaner-main-unit-green.jpg",
     alt: "VA-110 ultra quiet 10L dry vacuum cleaner with stainless steel barrel on white background",
     model: "VA-110",
-    name: "10L Ultra-quiet Dry Vacuum Cleaner",
+    name: "VA-110 10L Ultra-quiet Dry Vacuum Cleaner",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
@@ -504,7 +504,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bl-101/bl-101-135w-3-speed-floor-blower-white-background.jpg",
     alt: "BL-101 135W 3-speed floor blower in blue with black control hood, digital panel and wide front outlet grille on white background",
     model: "BL-101",
-    name: "135W 3-Speed Blower",
+    name: "BL-101 135W 3-Speed Blower",
     group: "eq",
     cat: "blower",
     parent: "blower"
@@ -514,7 +514,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bl-102/bl-102-200w-3-speed-floor-blower-white-background.jpg",
     alt: "BL-102 200W 3-speed floor blower in blue with a top carry handle, metal control panel, front outlet grille and guarded side intake on white background",
     model: "BL-102",
-    name: "200W 3-Speed Blower",
+    name: "BL-102 200W 3-Speed Blower",
     group: "eq",
     cat: "blower",
     parent: "blower"
@@ -524,7 +524,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bl-103/bl-103-350w-3-speed-floor-blower-white-background.jpg",
     alt: "BL-103 350W 3-speed floor blower in blue with a top carry handle, front control panel with two rotary dials, wide outlet grille at the base and large guarded side intake, on white background",
     model: "BL-103",
-    name: "350W 3-Speed Blower",
+    name: "BL-103 350W 3-Speed Blower",
     group: "eq",
     cat: "blower",
     parent: "blower"
@@ -534,7 +534,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bl-104/bl-104-900w-3-speed-floor-blower-blue-white-background.jpg",
     alt: "BL-104 900W 3-speed floor blower in blue with a top carry handle, telescopic pull handle behind it, two rotary dials on the front panel, wide low outlet grille and rear wheels, on white background",
     model: "BL-104",
-    name: "900W 3-Speed Blower",
+    name: "BL-104 900W 3-Speed Blower",
     group: "eq",
     cat: "blower",
     parent: "blower"
@@ -544,7 +544,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/bl-105/bl-105-hot-cold-3-speed-floor-blower-blue-white-background.jpg",
     alt: "BL-105 hot and cold 3-speed floor blower in blue with a two-section retractable pull handle raised at the back, rubber wheels, a wide low outlet grille across the front base and a guarded round intake fan on the side, on white background",
     model: "BL-105",
-    name: "Hot & Cold 3-Speed Blower",
+    name: "BL-105 Hot & Cold 3-Speed Blower",
     group: "eq",
     cat: "blower",
     parent: "blower"
@@ -554,7 +554,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-101/a-101b-154rpm-floor-brush-17-inch-black-bristle-white-background.jpg",
     alt: "154rpm floor brush A-101 disc brush for single-disc floor scrubber and polisher, black bristle, 17 inch standard with 18 and 13 inch sizes, white background",
     model: "A-101",
-    name: "154rpm Floor Brush",
+    name: "A-101 154rpm Floor Brush",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -564,7 +564,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-102/a-102b-154rpm-carpet-brush-two-tone-bristle-white-background.jpg",
     alt: "154rpm carpet brush A-102 rotary brush for carpet extractor and buffer, white inner and black outer bristle, 17 inch standard with 18 and 13 inch sizes, white background",
     model: "A-102",
-    name: "154rpm Carpet Brush",
+    name: "A-102 154rpm Carpet Brush",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -574,7 +574,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-103/a-103b-154rpm-pad-holder-studded-grip-face-white-background.jpg",
     alt: "154rpm pad holder A-103 drive pad holder with studded grip face for floor scrubber and buffer pads, 17 inch standard with 18 inch A-103A, white background",
     model: "A-103",
-    name: "154rpm Pad Holder",
+    name: "A-103 154rpm Pad Holder",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -584,7 +584,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-104/a-104b-175rpm-floor-brush-black-bristle-white-background.jpg",
     alt: "175rpm floor brush A-104 rotary scrub brush with dense black bristle for 175 rpm floor machine and buffer, 17 inch standard with 18 inch A-104A, white background",
     model: "A-104",
-    name: "175rpm Floor Brush",
+    name: "A-104 175rpm Floor Brush",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -594,7 +594,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-105/a-105b-175rpm-carpet-brush-two-tone-bristle-white-background.jpg",
     alt: "175rpm carpet brush A-105 rotary carpet brush with white inner and black outer bristle for 175 rpm floor machine carpet shampoo, 17 inch standard with 18 inch A-105A, white background",
     model: "A-105",
-    name: "175rpm Carpet Brush",
+    name: "A-105 175rpm Carpet Brush",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -604,7 +604,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-106/a-106b-175rpm-pad-holder-studded-grip-face-white-background.jpg",
     alt: "175rpm pad holder A-106 pad driver with studded grip face for 175 rpm floor machine and buffer pads, 17 inch standard with 18 inch A-106A, white background",
     model: "A-106",
-    name: "175rpm Pad Holder",
+    name: "A-106 175rpm Pad Holder",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -614,7 +614,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-107/a-107-20-inch-burnish-plate-white-background.jpg",
     alt: "20 inch burnish plate A-107 with textured burnishing face and blue centre hub with six screws for a high speed floor burnisher, white background",
     model: "A-107",
-    name: "Burnish Plate",
+    name: "A-107 Burnish Plate",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -624,7 +624,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-108/a-108-white-floor-pad-17-20-inch-white-background.jpg",
     alt: "white floor pad A-108 white non-woven buffing pad for single disc floor machine and buffer polishing, 17 inch standard with 20 inch A-108A, white background",
     model: "A-108",
-    name: "White Floor Pad",
+    name: "A-108 White Floor Pad",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -634,7 +634,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-109/a-109-red-floor-pad-17-20-inch-white-background.jpg",
     alt: "red floor pad A-109 red non-woven scrubbing pad for single disc floor machine scrubbing and spray buffing, 17 inch standard with 20 inch A-109A, white background",
     model: "A-109",
-    name: "Red Floor Pad",
+    name: "A-109 Red Floor Pad",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -644,7 +644,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/a-110/a-110-black-floor-pad-17-20-inch-white-background.jpg",
     alt: "black floor pad A-110 black non-woven stripping pad for single disc floor machine stripping old finish before recoating, 17 inch standard with 20 inch A-110A, white background",
     model: "A-110",
-    name: "Black Floor Pad",
+    name: "A-110 Black Floor Pad",
     group: "eq",
     cat: "equipment-accessories",
     parent: "equipment-accessories"
@@ -654,7 +654,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-101/wr-101-34l-double-mop-wringer-trolley-white-background.jpg",
     alt: "34L double mop wringer trolley WR-101 with clean and dirty water chambers, wringer basket and four swivel castors for hotel housekeeping and contract cleaning, white background",
     model: "WR-101",
-    name: "Double Mop Wringer Trolley",
+    name: "WR-101 Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -664,7 +664,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-102a/wr-102a-24l-single-mop-wringer-trolley-white-background.jpg",
     alt: "24L single mop wringer trolley WR-102A with side-press wringer basket and four swivel castors for restaurants, offices and small hotel floors, white background",
     model: "WR-102A",
-    name: "Single Mop Wringer Trolley",
+    name: "WR-102A Single Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -674,7 +674,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-102b/wr-102b-24l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
     alt: "24L single mop wringer trolley WR-102B with drain hose, side-press wringer basket and four swivel castors for offices, shops and small hotels, white background",
     model: "WR-102B",
-    name: "Single Mop Wringer Trolley with Drain Hose",
+    name: "WR-102B Single Mop Wringer Trolley with Drain Hose",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -684,7 +684,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-103a/wr-103a-32l-single-mop-wringer-trolley-white-background.jpg",
     alt: "32L single mop wringer trolley WR-103A with clip-on PP wringer basket and four swivel castors for schools, hospitals and warehouses, white background",
     model: "WR-103A",
-    name: "32L Single Mop Wringer Trolley",
+    name: "WR-103A 32L Single Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -694,7 +694,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-103b/wr-103b-32l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
     alt: "32L single mop wringer trolley with drain hose WR-103B and four swivel castors for schools, hospitals and warehouses, white background",
     model: "WR-103B",
-    name: "32L Single Mop Wringer Trolley with Drain Hose",
+    name: "WR-103B 32L Single Mop Wringer Trolley with Drain Hose",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -704,7 +704,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-104a/wr-104a-36l-single-mop-wringer-trolley-white-background.jpg",
     alt: "36L single mop wringer trolley WR-104A, clip-on PP wringer basket and four swivel castors for schools, hospitals and warehouses, white background",
     model: "WR-104A",
-    name: "36L Single Mop Wringer Trolley",
+    name: "WR-104A 36L Single Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -714,7 +714,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-104b/wr-104b-36l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
     alt: "36L single mop wringer trolley with drain hose WR-104B, clip-on PP wringer basket and four swivel castors for schools, hospitals and warehouses, white background",
     model: "WR-104B",
-    name: "36L Single Mop Wringer Trolley with Drain Hose",
+    name: "WR-104B 36L Single Mop Wringer Trolley with Drain Hose",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -724,7 +724,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-105a/wr-105a-20l-single-mop-wringer-trolley-white-background.jpg",
     alt: "20L single mop wringer trolley WR-105A with down-press wringer and four iron castors for hotel rooms, clinics and offices, white background",
     model: "WR-105A",
-    name: "20L Single Mop Wringer Trolley",
+    name: "WR-105A 20L Single Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -734,7 +734,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-105b/wr-105b-20l-single-mop-wringer-trolley-white-background.jpg",
     alt: "20L single mop wringer trolley WR-105B with down-press wringer and four plastic castors for hotel rooms, clinics and offices, white background",
     model: "WR-105B",
-    name: "20L Single Mop Wringer Trolley with Plastic Castors",
+    name: "WR-105B 20L Single Mop Wringer Trolley with Plastic Castors",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -744,7 +744,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-106/wr-106-36l-down-press-double-mop-wringer-trolley-white-background.jpg",
     alt: "36L down-press double mop wringer trolley WR-106 with blue clean bucket, red dirty bucket and four swivel castors for hotels, hospitals and large floors, white background",
     model: "WR-106",
-    name: "36L Down-Press Double Mop Wringer Trolley",
+    name: "WR-106 36L Down-Press Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -754,7 +754,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-107/wr-107-50l-double-mop-wringer-trolley-white-background.jpg",
     alt: "50L double mop wringer trolley WR-107 with red dirty bucket, blue clean bucket and yellow down-press wringer for hotel corridors, hospital wards and offices, white background",
     model: "WR-107",
-    name: "50L Double Mop Wringer Trolley",
+    name: "WR-107 50L Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -764,7 +764,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pst-101/pst-101-six-colour-round-storage-bin-no-castors-white-background.jpg",
     alt: "Round storage bin PST-101 in yellow, green and blue with lid and rim ears standing on the floor with no castors and no base platform, plastic storage bin in capacities from 23L to 208L for hotels, restaurants and laundry rooms, white background",
     model: "PST-101",
-    name: "Round Storage Bin",
+    name: "PST-101 Round Storage Bin",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -774,7 +774,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pst-102/pst-102-wheeled-round-storage-bin-six-colour-white-background.jpg",
     alt: "PST-102 wheeled round storage bin with wheel base in yellow, green and blue, lidded body with rim ears on four swivel castors, plastic storage bin from 23L to 208L for hotels, restaurant kitchens, hospitals and laundry rooms, white background",
     model: "PST-102",
-    name: "Round Storage Bin with Wheel Base",
+    name: "PST-102 Round Storage Bin with Wheel Base",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -784,7 +784,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pst-103/pst-103-dark-grey-round-storage-bin-40l-80l-white-background.jpg",
     alt: "PST-103 dark grey round storage bin in 40L and 80L without base or castors, lidded body with rim ears standing flat on the floor, plastic storage bin for hotel housekeeping, restaurant kitchens and laundry rooms, white background",
     model: "PST-103",
-    name: "Round Storage Bin without Base",
+    name: "PST-103 Round Storage Bin without Base",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -794,7 +794,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pst-104/pst-104-dark-grey-round-storage-bin-80l-120l-168l-white-background.jpg",
     alt: "PST-104 dark grey round storage bin with wheel base in 80L, 120L and 168L, lidded body on a base platform with four swivel castors, plastic storage bin for hotels, airports, hot spring resorts and factories, white background",
     model: "PST-104",
-    name: "Round Storage Bin with Wheel Base",
+    name: "PST-104 Round Storage Bin with Wheel Base",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -804,7 +804,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pst-105/pst-105-120l-half-round-head-dustbin-with-ashtray-dark-grey-white-background.jpg",
     alt: "PST-105-120 120L half round head dustbin with built-in ashtray in dark grey, push flap entry with PUSH arrow and side rim ears, plastic litter bin for hotel lobbies, airports, hot spring pool decks and factories, white background",
     model: "PST-105-120",
-    name: "120L Half Round Head Dustbin with Ashtray",
+    name: "PST-105-120 120L Half Round Head Dustbin with Ashtray",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -814,7 +814,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pst-106/pst-106-120l-funnel-dustbin-dark-grey-white-background.jpg",
     alt: "PST-106-120 120L funnel dustbin in dark grey with lift-off lid and round funnel opening, two side rim ears, plastic waste bin for hotel back-of-house, airports, hot spring pool decks and factories, white background",
     model: "PST-106-120",
-    name: "120L Funnel Dustbin",
+    name: "PST-106-120 120L Funnel Dustbin",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -824,7 +824,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pg-101/pg-101-classification-pedal-dustbin-six-colour-white-background.jpg",
     alt: "PG-101 classification pedal dustbin in six colours, yellow, yellow-grey, grey, green, blue and red, step pedal and hinged lid, plastic waste bin for hospitals, hotel back-of-house, airports, hot spring pool decks and factories, white background",
     model: "PG-101",
-    name: "Classification Pedal Dustbin 30L/45L/68L/87L",
+    name: "PG-101 Classification Pedal Dustbin 30L/45L/68L/87L",
     group: "pl",
     cat: "pedal-garbage-bin",
     parent: "dustbin"
@@ -834,7 +834,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/pg-102/pg-102-pedal-dustbin-six-colour-white-background.jpg",
     alt: "PG-102 classification pedal dustbin 15L 25L 35L 45L 55L in six colours, yellow, yellow-grey, grey, green, blue and red, step pedal and hinged lid, plastic waste bin for hotels, clinics, offices and factories, white background",
     model: "PG-102",
-    name: "Classification Pedal Dustbin 15L/25L/35L/45L/55L",
+    name: "PG-102 Classification Pedal Dustbin 15L/25L/35L/45L/55L",
     group: "pl",
     cat: "pedal-garbage-bin",
     parent: "dustbin"
@@ -844,7 +844,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/tc-101/tc-101-turning-cover-dustbin-with-castors-white-background.jpg",
     alt: "TC-101 turning cover dustbin 60L and 120L with base platform and castors in grey, green, blue and red, swing lid plastic litter bin for hotels, airports and factories, white background",
     model: "TC-101",
-    name: "60L/120L Turning Cover Dustbin with Castors",
+    name: "TC-101 60L/120L Turning Cover Dustbin with Castors",
     group: "pl",
     cat: "turning-cover-dustbin",
     parent: "dustbin"
@@ -854,7 +854,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/tc-103/tc-103-100l-turning-cover-dustbin-four-colours-white-background.jpg",
     alt: "TC-103 turning cover dustbin 25L 40L 60L 100L in grey, green, blue and red, wide top self-closing swing lid plastic litter bin for hotel lobbies, airports and factories, white background",
     model: "TC-103",
-    name: "25L/40L/60L/100L Turning Cover Dustbin",
+    name: "TC-103 25L/40L/60L/100L Turning Cover Dustbin",
     group: "pl",
     cat: "turning-cover-dustbin",
     parent: "dustbin"
@@ -864,7 +864,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/tc-104/tc-104-hand-free-dustbin-80l-60l-grey-white-background.jpg",
     alt: "TC-104 hand free dustbin 60L and 80L in grey with push top cover and no pedal, plastic waste bin for hotel rooms, clinics and offices, white background",
     model: "TC-104",
-    name: "60L/80L Hand Free Dustbin",
+    name: "TC-104 60L/80L Hand Free Dustbin",
     group: "pl",
     cat: "turning-cover-dustbin",
     parent: "dustbin"
@@ -874,7 +874,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/tc-105/tc-105-hand-free-dustbin-12l-25l-35l-grey-white-background.jpg",
     alt: "TC-105 hand free dustbin 12L 25L 35L in grey with push top cover and no pedal, compact plastic waste bin for bathrooms, guest rooms and offices, white background",
     model: "TC-105",
-    name: "12L/25L/35L Hand Free Dustbin",
+    name: "TC-105 12L/25L/35L Hand Free Dustbin",
     group: "pl",
     cat: "turning-cover-dustbin",
     parent: "dustbin"
@@ -884,7 +884,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/cl-101/cl-101-joint-dustbin-four-stream-87l-white-background.jpg",
     alt: "CL-101 87L joint dustbin with green, grey, blue and red lids, four stream colour coded recycling station for airports, malls and campuses, white background",
     model: "CL-101",
-    name: "87L Four Stream Joint Dustbin",
+    name: "CL-101 87L Four Stream Joint Dustbin",
     group: "pl",
     cat: "classification-dustbin",
     parent: "dustbin"
@@ -894,7 +894,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/cl-102/cl-102-180l-joint-dustbin-three-stream-white-background.jpg",
     alt: "CL-102 180L joint dustbin with blue, red and yellow lids, three stream colour coded recycling station for depots, plants and public spaces, white background",
     model: "CL-102",
-    name: "180L Joint Dustbin",
+    name: "CL-102 180L Joint Dustbin",
     group: "pl",
     cat: "classification-dustbin",
     parent: "dustbin"
@@ -904,7 +904,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ba-101/ba-101-21l-slim-bathroom-dustbin-blue-grey-white-background.jpg",
     alt: "BA-101 21L slim lidded bathroom dustbin in blue and grey, tall narrow plastic waste bin for hotel bathrooms, clinics and washrooms, white background",
     model: "BA-101",
-    name: "21L Slim Bathroom Dustbin",
+    name: "BA-101 21L Slim Bathroom Dustbin",
     group: "pl",
     cat: "bathroom-dustbin",
     parent: "dustbin"
@@ -914,7 +914,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ba-102/ba-102-open-top-bathroom-dustbin-black-ivory-slate-beige-white-background.jpg",
     alt: "BA-102 open top bathroom dustbin 8L and 8.5L in black, ivory, slate and beige, slim plastic waste bin for hotel bathrooms, guest rooms and offices, white background",
     model: "BA-102",
-    name: "8L/8.5L Open Top Bathroom Dustbin",
+    name: "BA-102 8L/8.5L Open Top Bathroom Dustbin",
     group: "pl",
     cat: "bathroom-dustbin",
     parent: "dustbin"
@@ -924,7 +924,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ba-105/ba-105-square-trash-can-8l-grey-yellow-white-background.jpg",
     alt: "BA-105 8L square trash can in grey and yellow, open top slim plastic waste bin for hotel rooms, offices and classrooms, white background",
     model: "BA-105",
-    name: "8L Square Trash Can",
+    name: "BA-105 8L Square Trash Can",
     group: "pl",
     cat: "bathroom-dustbin",
     parent: "dustbin"
@@ -934,7 +934,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-101/ou-101-blue-poly-tilt-truck-350l-450l-white-background.jpg",
     alt: "OU-101 350L and 450L blue polyethylene tilt truck on a steel frame with rear wheels and front castors, waste collection truck for factories, warehouses and recycling yards, white background",
     model: "OU-101",
-    name: "350L/450L Tilt Truck",
+    name: "OU-101 350L/450L Tilt Truck",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -944,7 +944,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-102/ou-102-660l-1100l-four-wheel-waste-container-white-background.jpg",
     alt: "OU-102 660L and 1100L four wheel waste container in green, blue, red and grey, large outdoor plastic garbage bin for housing estates and municipal collection, white background",
     model: "OU-102",
-    name: "660L/1100L Four Wheel Waste Container",
+    name: "OU-102 660L/1100L Four Wheel Waste Container",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -954,7 +954,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-103/ou-103-100l-120l-240l-wheelie-bin-grey-green-blue-red-white-background.jpg",
     alt: "OU-103 100L, 120L and 240L two wheel wheelie bin in grey, green, blue and red, kerbside plastic outdoor garbage bin for streets, housing estates and schools, white background",
     model: "OU-103",
-    name: "100L/120L/240L Wheelie Bin",
+    name: "OU-103 100L/120L/240L Wheelie Bin",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -964,7 +964,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-104/ou-104-wheelie-bin-pulling-handle-grey-green-blue-red-white-background.jpg",
     alt: "OU-104 100L, 120L and 240L two wheel wheelie bin with a steel pulling handle in grey, green, blue and red, plastic outdoor garbage bin for long kerbside routes, white background",
     model: "OU-104",
-    name: "Wheelie Bin with Pulling Handle",
+    name: "OU-104 Wheelie Bin with Pulling Handle",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -974,7 +974,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-105/ou-105-240l-tapered-outdoor-garbage-bin-grey-green-blue-red-white-background.jpg",
     alt: "OU-105 240L tapered outdoor garbage bin with overhanging lid in grey, green, blue and red, plastic public waste bin for streets, parks and markets, white background",
     model: "OU-105",
-    name: "240L Tapered Outdoor Garbage Bin",
+    name: "OU-105 240L Tapered Outdoor Garbage Bin",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -984,7 +984,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-106/ou-106-100l-120l-240l-ribbed-outdoor-garbage-bin-grey-green-blue-red-white-background.jpg",
     alt: "OU-106 100L, 120L and 240L ribbed outdoor garbage bin in grey, green, blue and red, heavy duty plastic street waste bin for estates and commercial frontage, white background",
     model: "OU-106",
-    name: "100L/120L/240L Outdoor Garbage Bin",
+    name: "OU-106 100L/120L/240L Outdoor Garbage Bin",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -994,7 +994,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-107/ou-107-120l-240l-food-waste-bin-pedal-wheels-grey-green-blue-red-white-background.jpg",
     alt: "OU-107 120L and 240L food waste bin with a foot pedal and wheels in grey, green, blue and red, plastic kitchen waste container for canteens, hotels and estates, white background",
     model: "OU-107",
-    name: "120L/240L Food Waste Bin with Pedal",
+    name: "OU-107 120L/240L Food Waste Bin with Pedal",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -1004,7 +1004,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-108/ou-108-60l-outdoor-garbage-bin-castors-grey-green-blue-red-white-background.jpg",
     alt: "OU-108 60L outdoor garbage bin on four castors in grey, green, blue and red, wheeled lidded plastic waste bin for campuses, hotels and event grounds, white background",
     model: "OU-108",
-    name: "60L Outdoor Garbage Bin on Castors",
+    name: "OU-108 60L Outdoor Garbage Bin on Castors",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -1014,7 +1014,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-109/ou-109-60l-pedal-waste-bin-legs-grey-green-blue-white-background.jpg",
     alt: "OU-109 60L pedal waste bin on stainless steel legs in grey, green and blue, hygienic foot pedal plastic bin for clinics, hotels and washrooms, white background",
     model: "OU-109",
-    name: "60L Pedal Waste Bin on Legs",
+    name: "OU-109 60L Pedal Waste Bin on Legs",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -1024,7 +1024,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/ou-110/ou-110-60l-120l-240l-pedal-side-wheel-garbage-bin-grey-white-background.jpg",
     alt: "OU-110 60L, 120L and 240L pedal side wheel garbage bin in grey, foot pedal plastic outdoor waste container for housing estates, canteens and markets, white background",
     model: "OU-110",
-    name: "60L/120L/240L Pedal Side Wheel Garbage Bin",
+    name: "OU-110 60L/120L/240L Pedal Side Wheel Garbage Bin",
     group: "pl",
     cat: "outdoor-garbage-cart",
     parent: "dustbin"
@@ -1034,7 +1034,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/wr-108/wr-108-35l-down-press-double-mop-wringer-trolley-white-background.jpg",
     alt: "35L down-press double mop wringer trolley WR-108 with yellow wash bucket, red wringer insert, blue second bucket and black base platform for hotels, hospitals and schools, white background",
     model: "WR-108",
-    name: "35L/15/4L Down-Press Double Mop Wringer Trolley",
+    name: "WR-108 35L/15/4L Down-Press Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"

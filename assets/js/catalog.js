@@ -37,13 +37,9 @@
 
       var body = document.createElement('div');
       body.className = 'prod-card-body';
-      var model = document.createElement('span');
-      model.className = 'prod-model';
-      model.textContent = p.model;
       var name = document.createElement('div');
       name.className = 'prod-name';
       name.textContent = p.name;
-      body.appendChild(model);
       body.appendChild(name);
 
       card.appendChild(imgWrap);
