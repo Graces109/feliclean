@@ -209,3 +209,28 @@
   document.addEventListener('scroll', navmenuScrollspy);
 
 })();
+/**
+ * Sync --header-h with real fixed header height.
+ * 页面顶部间距（hero 轮播 / 内页绿色横幅 / 产品详情）跟随页头实际高度，
+ * 避免固定页头盖住 banner 顶部。
+ */
+(function () {
+  const header = document.querySelector('.header');
+  if (!header) return;
+
+  let lastH = -1;
+  function syncHeaderHeight() {
+    const h = Math.round(header.getBoundingClientRect().height);
+    if (h > 0 && h !== lastH) {
+      document.documentElement.style.setProperty('--header-h', h + 'px');
+      lastH = h;
+    }
+  }
+
+  syncHeaderHeight();
+  window.addEventListener('resize', syncHeaderHeight);
+  window.addEventListener('orientationchange', syncHeaderHeight);
+  window.addEventListener('load', syncHeaderHeight);
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(syncHeaderHeight); }
+  if ('ResizeObserver' in window) { new ResizeObserver(syncHeaderHeight).observe(header); }
+})();

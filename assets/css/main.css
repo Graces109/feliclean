@@ -5083,44 +5083,60 @@ section,
 
 
 /*--------------------------------------------------------
-# Mobile header / footer logo sizing (prevents horizontal overflow)
+/*--------------------------------------------------------
+# Header metrics & logo sizing
+# --header-h 由 assets/js/main.js 按真实页头高度写入，页面顶部间距统一跟随，
+#   避免固定页头遮住 banner / hero 顶部
 --------------------------------------------------------*/
+:root { --header-h: 88px; }
+
+/* Header / footer logo：素材已裁掉透明留白，按高度控制可见尺寸 */
+.header .logo img.brand-logo {
+  height: 48px;
+  max-height: 48px;
+  width: auto;
+  margin-right: 10px;
+}
+.header .logo img { max-height: 48px; }
+
+.footer .footer-about img.footer-logo {
+  height: 42px;
+  max-height: 42px;
+  width: auto;
+}
+.footer .footer-about .logo img { max-height: 42px; }
+
+/* 顶部间距跟随页头实际高度 */
+.home-slider { margin-top: var(--header-h); }
+.page-header { padding-top: calc(var(--header-h) + 34px); }
+.product-detail { padding-top: calc(var(--header-h) + 16px); }
+
 @media (max-width: 991.98px) {
   html, body { overflow-x: hidden; }
 
   .header { padding: 10px 0; }
   .header .logo img.brand-logo {
-    height: 40px;
-    max-height: 40px;
+    height: 38px;
+    max-height: 38px;
     width: auto;
-    max-width: 60vw;
+    max-width: 62vw;
     margin-right: 6px;
   }
-  .header .logo img { max-height: 40px; }
+  .header .logo img { max-height: 38px; }
 
-  .home-slider { margin-top: 58px; }
+  .footer .footer-about img.footer-logo { height: 30px; max-height: 30px; max-width: 70vw; }
+  .footer .footer-about .logo img { max-height: 30px; }
 
-  .footer .footer-about img.footer-logo {
-    height: 64px;
-    max-height: 64px;
-    width: auto;
-    max-width: 72vw;
-  }
-  .footer .footer-about .logo img { max-height: 64px; }
+  .page-header { padding-top: calc(var(--header-h) + 26px); }
+  .page-header h1 { font-size: 32px; }
+  .product-detail { padding-top: calc(var(--header-h) + 18px); padding-bottom: 56px; }
+  .home-slider { margin-top: var(--header-h); }
 }
 
 @media (max-width: 480px) {
-  .header .logo img.brand-logo { height: 34px; max-height: 34px; max-width: 58vw; }
-  .home-slider { margin-top: 52px; }
-  .footer .footer-about img.footer-logo { height: 56px; max-height: 56px; }
-}
-/* Compact header means inner pages need less top padding on mobile */
-@media (max-width: 991.98px) {
-  .page-header { padding: 86px 0 40px; }
-  .product-detail { padding-top: 78px; padding-bottom: 56px; }
-}
-@media (max-width: 480px) {
-  .page-header { padding: 76px 0 34px; }
+  .header .logo img.brand-logo { height: 36px; max-height: 36px; max-width: 58vw; }
   .page-header h1 { font-size: 26px; }
-  .product-detail { padding-top: 70px; }
 }
+
+/* 内页绿色横幅标题沿用白色（全局 h1 默认黑色，会压绿底） */
+.page-header h1 { color: #ffffff; }
