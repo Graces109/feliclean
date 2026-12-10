@@ -5080,3 +5080,47 @@ section,
   .pdp-desc--wide p { font-size: 16px; }
 }
 
+
+
+/*--------------------------------------------------------
+# Mobile header / footer logo sizing (prevents horizontal overflow)
+--------------------------------------------------------*/
+@media (max-width: 991.98px) {
+  html, body { overflow-x: hidden; }
+
+  .header { padding: 10px 0; }
+  .header .logo img.brand-logo {
+    height: 40px;
+    max-height: 40px;
+    width: auto;
+    max-width: 60vw;
+    margin-right: 6px;
+  }
+  .header .logo img { max-height: 40px; }
+
+  .home-slider { margin-top: 58px; }
+
+  .footer .footer-about img.footer-logo {
+    height: 64px;
+    max-height: 64px;
+    width: auto;
+    max-width: 72vw;
+  }
+  .footer .footer-about .logo img { max-height: 64px; }
+}
+
+@media (max-width: 480px) {
+  .header .logo img.brand-logo { height: 34px; max-height: 34px; max-width: 58vw; }
+  .home-slider { margin-top: 52px; }
+  .footer .footer-about img.footer-logo { height: 56px; max-height: 56px; }
+}
+/* Compact header means inner pages need less top padding on mobile */
+@media (max-width: 991.98px) {
+  .page-header { padding: 86px 0 40px; }
+  .product-detail { padding-top: 78px; padding-bottom: 56px; }
+}
+@media (max-width: 480px) {
+  .page-header { padding: 76px 0 34px; }
+  .page-header h1 { font-size: 26px; }
+  .product-detail { padding-top: 70px; }
+}
