@@ -1,103 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://feliclean.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://feliclean.com/products.html</loc><priority>0.9</priority></url>
-  <url><loc>https://feliclean.com/cleaning-equipment.html</loc><priority>0.8</priority></url>
-  <url><loc>https://feliclean.com/plastic.html</loc><priority>0.8</priority></url>
-  <url><loc>https://feliclean.com/service-cart.html</loc><priority>0.8</priority></url>
-  <url><loc>https://feliclean.com/cleaning-tools.html</loc><priority>0.8</priority></url>
-  <url><loc>https://feliclean.com/mop.html</loc><priority>0.8</priority></url>
-  <url><loc>https://feliclean.com/hotel-supplies.html</loc><priority>0.8</priority></url>
-  <url><loc>https://feliclean.com/sd-101.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sd-102.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sd-103.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sd-104.html</loc><priority>0.7</priority></url>
-
-  <url><loc>https://feliclean.com/sw-101.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sw-102.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sw-103.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sw-104.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sw-105.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sw-106.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/sw-107.html</loc><priority>0.7</priority></url>
-<url><loc>https://feliclean.com/so-101.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/so-102.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/so-103.html</loc><priority>0.7</priority></url>
-  <url><loc>https://feliclean.com/ca-101.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/cp-101.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/cp-102.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/cp-103.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/cp-104.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-101.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-102.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-103.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-104.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-105.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-106.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-108.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-109.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/va-110.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-101a.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-101b.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-102a.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-102b.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-103a.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-103b.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-104.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-105.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-106.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-108.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-109.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-110.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bu-111.html</loc><priority>0.6</priority></url>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-
-
-
-
-
-
-  <url><loc>https://feliclean.com/bl-101.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bl-102.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bl-103.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bl-104.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/bl-105.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/ca-102.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/ca-103.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/ca-104.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/ca-105.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-101.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-102.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-103.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-104.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-105.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-106.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-107.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-108.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-109.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/a-110.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-101.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-102a.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-102b.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-103a.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-103b.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-104a.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-104b.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-105a.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-105b.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-106.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-107.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/wr-108.html</loc><priority>0.6</priority></url>
-<url><loc>https://feliclean.com/pst-101.html</loc><priority>0.6</priority></url>
-  <url><loc>https://feliclean.com/download.html</loc><priority>0.5</priority></url>
-  <url><loc>https://feliclean.com/quote.html</loc><priority>0.4</priority></url>
+  <url><loc>https://feliclean.com/a-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-106.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-107.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-108.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-109.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/a-110.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ba-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ba-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ba-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bl-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bl-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bl-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bl-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bl-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-101a.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-101b.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-102a.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-102b.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-103a.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-103b.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-106.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-108.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-109.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-110.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/bu-111.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ca-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ca-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ca-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ca-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ca-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/cl-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/cl-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/cleaning-equipment.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://feliclean.com/cleaning-tools.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://feliclean.com/cp-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/cp-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/cp-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/cp-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/download.html</loc><lastmod>2026-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://feliclean.com/hotel-supplies.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://feliclean.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+  <url><loc>https://feliclean.com/mop.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://feliclean.com/ou-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-106.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-107.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-108.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-109.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/ou-110.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/pg-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/pg-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/plastic.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://feliclean.com/products.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://feliclean.com/pst-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/pst-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/pst-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/pst-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/pst-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/pst-106.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/quote.html</loc><lastmod>2026-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://feliclean.com/sd-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sd-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sd-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sd-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/service-cart.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://feliclean.com/so-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/so-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/so-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sw-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sw-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sw-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sw-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sw-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sw-106.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/sw-107.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/tc-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/tc-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/tc-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/tc-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-102.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-103.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-104.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-105.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-106.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-108.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-109.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/va-110.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-101.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-102a.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-102b.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-103a.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-103b.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-104a.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-104b.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-105a.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-105b.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-106.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-107.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://feliclean.com/wr-108.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
 </urlset>
