@@ -507,6 +507,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-112b.html",
+    img: "assets/img/products/va-112b/va-112b-15l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-112B red 15L wet and dry vacuum cleaner with hose, stainless steel wand and floor brush for cafes, salons and offices",
+    model: "VA-112B",
+    name: "VA-112B 15L 1000W Wet and Dry Vacuum Cleaner",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
