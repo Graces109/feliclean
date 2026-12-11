@@ -518,6 +518,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-112c.html",
+    img: "assets/img/products/va-112c/va-112c-30l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-112C red 30L wet and dry vacuum cleaner with hose, stainless steel wand and floor brush for hotel housekeeping and car washes",
+    model: "VA-112C",
+    name: "VA-112C 30L 1000W Wet and Dry Vacuum Cleaner",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
