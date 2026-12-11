@@ -650,6 +650,16 @@ window.FELI_PRODUCTS = [
     parent: "blower"
   },
   {
+    href: "bl-106.html",
+    img: "assets/img/products/bl-106/bl-106-900w-3-speed-floor-blower-blue-white-background.jpg",
+    alt: "900W 3-speed floor blower BL-106 in blue with top carry handle and wide low outlet grille for drying washroom and corridor floors",
+    model: "BL-106",
+    name: "BL-106 900W 3-Speed Blower",
+    group: "eq",
+    cat: "blower",
+    parent: "blower"
+  },
+  {
     href: "a-101.html",
     img: "assets/img/products/a-101/a-101b-154rpm-floor-brush-17-inch-black-bristle-white-background.jpg",
     alt: "154rpm floor brush A-101 disc brush for single-disc floor scrubber and polisher, black bristle, 17 inch standard with 18 and 13 inch sizes, white background",
