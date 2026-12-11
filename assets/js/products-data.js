@@ -442,6 +442,17 @@ window.FELI_PRODUCTS = [
   },
 
   {
+    href: "va-107.html",
+    img: "assets/img/products/va-107/va-107-70l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-107A 70L wet and dry vacuum cleaner with stainless steel tank and 40 mm hose for hotel and workshop spill pickup",
+    model: "VA-107A/107B",
+    name: "VA-107A/107B 70L 2 or 3 Motors Wet and Dry Vacuum",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
+  {
     href: "va-108.html",
     img: "assets/img/products/va-108/va-108-80l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
     alt: "VA-108 80L three motor wet and dry vacuum cleaner with stainless steel tank on white background",
