@@ -562,6 +562,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-116.html",
+    img: "assets/img/products/va-116/va-116-70l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-116A 70L plastic tank wet and dry vacuum cleaner with yellow head and white polyethylene drum for car wash bays and hotel floors",
+    model: "VA-116A/116B",
+    name: "VA-116A/116B 70L 2 or 3 Motors Plastic Tank Wet and Dry Vacuum",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
