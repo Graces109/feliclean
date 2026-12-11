@@ -455,9 +455,9 @@ window.FELI_PRODUCTS = [
   {
     href: "va-108.html",
     img: "assets/img/products/va-108/va-108-80l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
-    alt: "VA-108 80L three motor wet and dry vacuum cleaner with stainless steel tank on white background",
-    model: "VA-108",
-    name: "VA-108 80L 3 Motor Wet and Dry Vacuum Cleaner with Stainless Steel",
+    alt: "VA-108A 80L wet and dry vacuum cleaner with stainless steel tank and drain hose for car wash and warehouse spill pickup",
+    model: "VA-108A/108B",
+    name: "VA-108A/108B 80L 2 or 3 Motors Wet and Dry Vacuum with Stainless Steel",
     group: "eq",
     cat: "vacuum-cleaner",
     parent: "vacuum-cleaner"
