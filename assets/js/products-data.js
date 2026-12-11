@@ -337,16 +337,6 @@ window.FELI_PRODUCTS = [
     parent: "carpet-machine"
   },
   {
-    href: "va-101.html",
-    img: "assets/img/products/va-101/va-101-backpack-vacuum-cleaner-main-unit.jpg",
-    alt: "VA-101 backpack vacuum cleaner with 1000W motor and 3L dust container",
-    model: "VA-101",
-    name: "VA-101 3L Backpack Vacuum Cleaner Silent Type",
-    group: "eq",
-    cat: "vacuum-cleaner",
-    parent: "vacuum-cleaner"
-  },
-  {
     href: "ca-101.html",
     img: "assets/img/products/ca-101/ca101-07.jpg",
     alt: "CA-101 small shape A caution board, CAUTION WET FLOOR",
