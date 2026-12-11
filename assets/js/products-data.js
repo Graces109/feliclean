@@ -551,6 +551,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-115.html",
+    img: "assets/img/products/va-115/va-115-70l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-115A green 70L wet and dry vacuum cleaner with wide 440mm stainless steel tank for hotel corridors and car wash bays",
+    model: "VA-115A/115B",
+    name: "VA-115A/115B 70L 2 or 3 Motors Wet and Dry Vacuum with Wide 440mm Tank",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
