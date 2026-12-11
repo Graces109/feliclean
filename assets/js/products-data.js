@@ -573,6 +573,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-117.html",
+    img: "assets/img/products/va-117/va-117-80l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "80L wet and dry vacuum cleaner VA-117A yellow stainless steel drum with two motors and drain hose for hotel corridors and warehouses",
+    model: "VA-117A/117B",
+    name: "VA-117A/117B 80L 2 or 3 Motors Stainless Steel Wet and Dry Vacuum",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
