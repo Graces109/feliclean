@@ -760,6 +760,16 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
+    href: "wr-101a.html",
+    img: "assets/img/products/wr-101a/wr-101a-34l-double-mop-wringer-trolley.jpg",
+    alt: "34L double mop wringer trolley WR-101A in yellow with side-press wringer basket, blue grip handle and four swivel castors for hotel housekeeping",
+    model: "WR-101A",
+    name: "WR-101A 34L Double Mop Wringer Trolley",
+    group: "pl",
+    cat: "wringer-trolley",
+    parent: "wringer-trolley"
+  },
+  {
     href: "wr-101b.html",
     img: "assets/img/products/wr-101b/wr-101b-34l-down-press-double-mop-wringer-trolley.jpg",
     alt: "34L down-press double mop wringer trolley WR-101B in yellow with grey wringer plate, four swivel castors and drain plug for hotel housekeeping",
