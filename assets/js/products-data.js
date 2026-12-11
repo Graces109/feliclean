@@ -540,6 +540,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-114.html",
+    img: "assets/img/products/va-114/va-114-30l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-114 green 30L wet and dry vacuum cleaner with stainless steel tank and Luxury Base for hotel floors and commercial kitchens",
+    model: "VA-114",
+    name: "VA-114 30L 1000W Wet and Dry Vacuum with Stainless Steel Tank",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
