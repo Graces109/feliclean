@@ -485,6 +485,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-111.html",
+    img: "assets/img/products/va-111/va-111-80l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-111A yellow 80L wet and dry vacuum cleaner with stainless steel tank and drain hose for hotel and facility spill cleanup",
+    model: "VA-111A/111B",
+    name: "VA-111A/111B 80L 2 or 3 Motors Wet and Dry Vacuum",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
