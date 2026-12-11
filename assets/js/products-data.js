@@ -496,6 +496,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-112.html",
+    img: "assets/img/products/va-112/va-112-10l-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-112A red 10L dry vacuum cleaner with hose, stainless steel wand and floor brush for hotel rooms and offices",
+    model: "VA-112A",
+    name: "VA-112A 10L 1000W Dry Vacuum Cleaner",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
