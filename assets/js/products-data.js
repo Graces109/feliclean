@@ -781,8 +781,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "wr-102a.html",
-    img: "assets/img/products/wr-102a/wr-102a-24l-single-mop-wringer-trolley-white-background.jpg",
-    alt: "24L single mop wringer trolley WR-102A with side-press wringer basket and four swivel castors for restaurants, offices and small hotel floors, white background",
+    img: "assets/img/products/wr-102a/wr-102a-24l-single-mop-wringer-trolley.jpg",
+    alt: "24L single mop wringer trolley WR-102A in yellow with side-press wringer basket, bucket-hook detail callout and four swivel castors for restaurants, offices and small hotel floors",
     model: "WR-102A",
     name: "WR-102A Single Mop Wringer Trolley",
     group: "pl",
@@ -790,11 +790,11 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-102b.html",
-    img: "assets/img/products/wr-102b/wr-102b-24l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
-    alt: "24L single mop wringer trolley WR-102B with drain hose, side-press wringer basket and four swivel castors for offices, shops and small hotels, white background",
-    model: "WR-102B",
-    name: "WR-102B Single Mop Wringer Trolley with Drain Hose",
+    href: "wr-102c.html",
+    img: "assets/img/products/wr-102c/wr-102c-24l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
+    alt: "24L single mop wringer trolley WR-102C with drain hose, side-press wringer basket and four swivel castors for offices, shops and small hotels, white background",
+    model: "WR-102C",
+    name: "WR-102C Single Mop Wringer Trolley with Drain Hose",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
