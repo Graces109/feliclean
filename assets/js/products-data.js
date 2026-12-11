@@ -529,6 +529,17 @@ window.FELI_PRODUCTS = [
     parent: "vacuum-cleaner"
   },
 
+  {
+    href: "va-113.html",
+    img: "assets/img/products/va-113/va-113-15l-wet-and-dry-vacuum-cleaner-main-unit.jpg",
+    alt: "VA-113 green 15L wet and dry vacuum cleaner with stainless steel tank and Luxury Base for hotels and apartments",
+    model: "VA-113",
+    name: "VA-113 15L 1000W Wet and Dry Vacuum with Stainless Steel Tank",
+    group: "eq",
+    cat: "vacuum-cleaner",
+    parent: "vacuum-cleaner"
+  },
+
 
 
 
