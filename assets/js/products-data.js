@@ -790,31 +790,11 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-103a.html",
+    href: "wr-103.html",
     img: "assets/img/products/wr-103a/wr-103a-32l-single-mop-wringer-trolley-white-background.jpg",
-    alt: "32L single mop wringer trolley WR-103A with clip-on PP wringer basket and four swivel castors for schools, hospitals and warehouses, white background",
-    model: "WR-103A",
-    name: "WR-103A 32L Single Mop Wringer Trolley",
-    group: "pl",
-    cat: "wringer-trolley",
-    parent: "wringer-trolley"
-  },
-  {
-    href: "wr-103b.html",
-    img: "assets/img/products/wr-103b/wr-103b-32l-single-mop-wringer-trolley.jpg",
-    alt: "32L single mop wringer trolley WR-103B in yellow with lift-off grid wringer basket, blue grip handle and four swivel castors for clinics, supermarkets and long corridors",
-    model: "WR-103B",
-    name: "WR-103B 32L Single Mop Wringer Trolley",
-    group: "pl",
-    cat: "wringer-trolley",
-    parent: "wringer-trolley"
-  },
-  {
-    href: "wr-103c.html",
-    img: "assets/img/products/wr-103c/wr-103c-32l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
-    alt: "32L single mop wringer trolley with drain hose WR-103C and four swivel castors for schools, hospitals and warehouses, white background",
-    model: "WR-103C",
-    name: "WR-103C 32L Single Mop Wringer Trolley with Drain Hose",
+    alt: "32L single mop wringer trolley heavy-duty WR-103A in yellow with clip-on wringer basket and four swivel castors, also available as economy WR-103B and drain-hose WR-103C for schools, hospitals and warehouses",
+    model: "WR-103A / WR-103B / WR-103C",
+    name: "32L Single Mop Wringer Trolley (WR-103A / WR-103B / WR-103C)",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
