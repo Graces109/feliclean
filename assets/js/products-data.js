@@ -1181,7 +1181,7 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ss-108.html",
-    img: "assets/img/products/ss-108/ss-108a-outdoor-stainless-steel-container-with-ashtray-white-background.jpg",
+    img: "assets/img/products/ss-108/ss-108a-ss-108b-stainless-steel-outdoor-recycling-containers-white-background.jpg",
     alt: "SS-108A brushed stainless steel outdoor litter container with a built-in ashtray and two drop-in mouths, for hotel entrances and pool decks, white background",
     model: "SS-108A / SS-108B",
     name: "SS-108 Stainless Steel Outdoor Recycling Container",

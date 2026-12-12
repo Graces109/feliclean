@@ -15,10 +15,10 @@
   <meta property="og:title" content="Stainless Steel Outdoor Recycling Container | SS-108A &amp; SS-108B">
   <meta property="og:description" content="Two brushed stainless steel outdoor containers: SS-108A with a built-in ashtray and two mouths, SS-108B a 1200 mm four-compartment recycling bin.">
   <meta property="og:url" content="https://feliclean.com/ss-108.html">
-  <meta property="og:image" content="https://feliclean.com/assets/img/products/ss-108/ss-108a-outdoor-stainless-steel-container-with-ashtray-white-background.jpg">
-  <meta property="og:image:alt" content="FeliClean SS-108A Two-mouth container with ashtray brushed stainless steel outdoor recycling container">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1500">
+  <meta property="og:image" content="https://feliclean.com/assets/img/products/ss-108/ss-108a-ss-108b-stainless-steel-outdoor-recycling-containers-white-background.jpg">
+  <meta property="og:image:alt" content="FeliClean SS-108 stainless steel outdoor recycling containers: SS-108A with ashtray and SS-108B four-compartment bin">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
   <meta name="twitter:card" content="summary_large_image">
 
 <link href="assets/img/favicon.png" rel="icon">
@@ -52,7 +52,7 @@
   "@type": "Product",
   "name": "Stainless Steel Outdoor Recycling Container (SS-108A / SS-108B)",
   "description": "Brushed stainless steel outdoor recycling containers: SS-108A with a built-in ashtray and two drop-in mouths, 580 x 330 x 800 mm; SS-108B a four-compartment classified recycling bin, 1200 x 360 x 760 mm.",
-  "image": "https://feliclean.com/assets/img/products/ss-108/ss-108a-outdoor-stainless-steel-container-with-ashtray-white-background.jpg",
+  "image": "https://feliclean.com/assets/img/products/ss-108/ss-108a-ss-108b-stainless-steel-outdoor-recycling-containers-white-background.jpg",
   "model": ["SS-108A", "SS-108B"],
   "brand": { "@type": "Brand", "name": "FeliClean" },
   "category": "Stainless Steel Dustbin",
@@ -526,22 +526,31 @@
               }
       };
       var IMAGES = {
-              "ss-108a": [
-                      {
-                              "src": "assets/img/products/ss-108/ss-108a-outdoor-stainless-steel-container-with-ashtray-white-background.jpg",
-                              "alt": "SS-108A Two-mouth container with ashtray brushed stainless steel outdoor recycling container, brushed stainless steel body with black base ring, white background",
-                              "mainAlt": "FeliClean SS-108A Two-mouth container with ashtray brushed stainless steel outdoor recycling container"
-                      }
-              ],
-              "ss-108b": [
-                      {
-                              "src": "assets/img/products/ss-108/ss-108b-4-compartment-stainless-steel-recycling-bin-white-background.jpg",
-                              "alt": "SS-108B Four compartments brushed stainless steel outdoor recycling container, brushed stainless steel body with black base ring, white background",
-                              "mainAlt": "FeliClean SS-108B Four compartments brushed stainless steel outdoor recycling container"
-                      }
-              ]
+			"ss-108a": [
+				{
+					"src": "assets/img/products/ss-108/ss-108a-outdoor-stainless-steel-container-with-ashtray-white-background.jpg",
+					"alt": "SS-108A two-mouth outdoor container with built-in ashtray, brushed stainless steel body with black base ring, white background",
+					"mainAlt": "FeliClean SS-108A two-mouth stainless steel outdoor container with ashtray"
+				},
+				{
+					"src": "assets/img/products/ss-108/ss-108a-ss-108b-stainless-steel-outdoor-recycling-containers-white-background.jpg",
+					"alt": "SS-108 stainless steel outdoor recycling containers, SS-108A two-mouth unit with built-in ashtray and SS-108B four-compartment recycling bin, white background",
+					"mainAlt": "FeliClean SS-108 stainless steel outdoor recycling containers: SS-108A with ashtray and SS-108B four-compartment bin"
+				}
+			],
+			"ss-108b": [
+				{
+					"src": "assets/img/products/ss-108/ss-108b-4-compartment-stainless-steel-recycling-bin-white-background.jpg",
+					"alt": "SS-108B four-compartment outdoor recycling bin with colour-coded drop holes and printed fronts, white background",
+					"mainAlt": "FeliClean SS-108B four-compartment stainless steel outdoor recycling bin"
+				},
+				{
+					"src": "assets/img/products/ss-108/ss-108a-ss-108b-stainless-steel-outdoor-recycling-containers-white-background.jpg",
+					"alt": "SS-108 stainless steel outdoor recycling containers, SS-108A two-mouth unit with built-in ashtray and SS-108B four-compartment recycling bin, white background",
+					"mainAlt": "FeliClean SS-108 stainless steel outdoor recycling containers: SS-108A with ashtray and SS-108B four-compartment bin"
+				}
+			]
       };
-
       var thumbsBox = document.getElementById('pdpThumbs');
       var mainBox = document.getElementById('pdpMain');
       var mainImg = mainBox.querySelector('img');
@@ -657,6 +666,7 @@
       var m = /[?&]v=([a-z0-9-]+)/.exec(window.location.search);
       var startKey = (m && VARIANTS[m[1]]) ? m[1] : "ss-108a";
       applyVariant(startKey);
+      if (!m && activeThumbs.length > 1) { showMain(1); }   // 首屏主图 = A+B 合影
     });
   </script>
 
