@@ -1171,7 +1171,7 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ss-104.html",
-    img: "assets/img/products/ss-104/ss-104a-6l-stainless-steel-pedal-dustbin-white-background.jpg",
+    img: "assets/img/products/ss-104/ss-104-4-sizes-6l-8l-10l-14l-stainless-steel-pedal-dustbin-white-background.jpg",
     alt: "SS-104A 6L narrow brushed stainless steel pedal dustbin for guest rooms, soft-close lid and foot pedal, white background",
     model: "SS-104A / SS-104B / SS-104C / SS-104D",
     name: "SS-104 Narrow Stainless Steel Pedal Dustbin 6L / 8L / 10L / 14L",
