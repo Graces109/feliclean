@@ -1139,6 +1139,54 @@ window.FELI_PRODUCTS = [
     cat: "wringer-trolley",
     parent: "wringer-trolley"
   },
-
-
+  {
+    href: "ss-101.html",
+    img: "assets/img/products/ss-101/ss-101a-5l-stainless-steel-pedal-dustbin-white-background.jpg",
+    alt: "SS-101A 5L brushed stainless steel pedal dustbin with soft-close lid, foot pedal and black base ring, white background",
+    model: "SS-101A / SS-101B / SS-101C / SS-101D",
+    name: "SS-101 Stainless Steel Pedal Dustbin 5L / 8L / 10L / 13L",
+    group: "pl",
+    cat: "stainless-steel-dustbin",
+    parent: "stainless-steel-dustbin"
+  },
+  {
+    href: "ss-102.html",
+    img: "assets/img/products/ss-102/ss-102a-16l-stainless-steel-pedal-dustbin-white-background.jpg",
+    alt: "SS-102A 16L brushed stainless steel pedal dustbin with soft-close lid and foot pedal for kitchens and pantries, white background",
+    model: "SS-102A / SS-102B / SS-102C",
+    name: "SS-102 Large Stainless Steel Pedal Dustbin 16L / 20L / 27L",
+    group: "pl",
+    cat: "stainless-steel-dustbin",
+    parent: "stainless-steel-dustbin"
+  },
+  {
+    href: "ss-103.html",
+    img: "assets/img/products/ss-103/ss-103a-5l-stainless-steel-pedal-dustbin-white-background.jpg",
+    alt: "SS-103A 5L slim brushed stainless steel pedal dustbin for the gap beside a toilet, soft-close lid and foot pedal, white background",
+    model: "SS-103A / SS-103B / SS-103C",
+    name: "SS-103 Slim Stainless Steel Pedal Dustbin 5L / 12L / 18L",
+    group: "pl",
+    cat: "stainless-steel-dustbin",
+    parent: "stainless-steel-dustbin"
+  },
+  {
+    href: "ss-104.html",
+    img: "assets/img/products/ss-104/ss-104a-6l-stainless-steel-pedal-dustbin-white-background.jpg",
+    alt: "SS-104A 6L narrow brushed stainless steel pedal dustbin for guest rooms, soft-close lid and foot pedal, white background",
+    model: "SS-104A / SS-104B / SS-104C / SS-104D",
+    name: "SS-104 Narrow Stainless Steel Pedal Dustbin 6L / 8L / 10L / 14L",
+    group: "pl",
+    cat: "stainless-steel-dustbin",
+    parent: "stainless-steel-dustbin"
+  },
+  {
+    href: "ss-108.html",
+    img: "assets/img/products/ss-108/ss-108a-outdoor-stainless-steel-container-with-ashtray-white-background.jpg",
+    alt: "SS-108A brushed stainless steel outdoor litter container with a built-in ashtray and two drop-in mouths, for hotel entrances and pool decks, white background",
+    model: "SS-108A / SS-108B",
+    name: "SS-108 Stainless Steel Outdoor Recycling Container",
+    group: "pl",
+    cat: "stainless-steel-dustbin",
+    parent: "stainless-steel-dustbin"
+  },
 ];
