@@ -368,8 +368,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ca-104.html",
-    img: "assets/img/products/ca-104/ca104-01.jpg",
-    alt: "CA-104 large upright caution board, Warning Ahead",
+    img: "assets/img/products/ca-104/ca-104c-caution-wet-floor-upright-caution-board.jpg",
+    alt: "CA-104C caution wet floor upright caution board for hotels and public sites",
     model: "CA-104",
     name: "CA-104 Large Upright Caution Board",
     group: "pl",
