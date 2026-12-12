@@ -810,6 +810,16 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
+    href: "wr-106.html",
+    img: "assets/img/products/wr-106/wr-106-25l-down-press-single-mop-wringer-trolley-white-background.jpg",
+    alt: "25L down-press single mop wringer trolley WR-106 with yellow bucket, grey press plate, yellow-grip lever and four swivel castors for bathroom and clinic cleaning, white background",
+    model: "WR-106",
+    name: "WR-106 25L Down-Press Single Mop Wringer Trolley",
+    group: "pl",
+    cat: "wringer-trolley",
+    parent: "wringer-trolley"
+  },
+  {
     href: "wr-107a.html",
     img: "assets/img/products/wr-107a/wr-107a-18l-down-press-single-mop-wringer-trolley-white-background.jpg",
     alt: "18L down-press single mop wringer trolley WR-107A with chrome steel frame, red bucket and blue press plate on four swivel castors, white background",
