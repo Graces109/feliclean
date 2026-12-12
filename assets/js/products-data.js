@@ -911,8 +911,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "pst-106.html",
-    img: "assets/img/products/pst-106/pst-106-120l-funnel-dustbin-dark-grey-white-background.jpg",
-    alt: "ST-106 120L funnel dustbin in dark grey with lift-off lid and round funnel opening, two side rim ears, plastic waste bin for hotel back-of-house, airports, hot spring pool decks and factories, white background",
+    img: "assets/img/products/pst-106/pst-106-120l-funnel-dustbin-black-white-background.jpg",
+    alt: "ST-106 120L funnel dustbin in black with lift-off lid and round funnel opening, two side rim ears, plastic waste bin for hotel back-of-house, airports, hot spring pool decks and factories, white background",
     model: "ST-106",
     name: "ST-106 120L Funnel Dustbin",
     group: "pl",
