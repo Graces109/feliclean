@@ -820,11 +820,11 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-103b.html",
-    img: "assets/img/products/wr-103b/wr-103b-32l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
-    alt: "32L single mop wringer trolley with drain hose WR-103B and four swivel castors for schools, hospitals and warehouses, white background",
-    model: "WR-103B",
-    name: "WR-103B 32L Single Mop Wringer Trolley with Drain Hose",
+    href: "wr-103c.html",
+    img: "assets/img/products/wr-103c/wr-103c-32l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
+    alt: "32L single mop wringer trolley with drain hose WR-103C and four swivel castors for schools, hospitals and warehouses, white background",
+    model: "WR-103C",
+    name: "WR-103C 32L Single Mop Wringer Trolley with Drain Hose",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -840,11 +840,11 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-104b.html",
-    img: "assets/img/products/wr-104b/wr-104b-36l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
-    alt: "36L single mop wringer trolley with drain hose WR-104B, clip-on PP wringer basket and four swivel castors for schools, hospitals and warehouses, white background",
-    model: "WR-104B",
-    name: "WR-104B 36L Single Mop Wringer Trolley with Drain Hose",
+    href: "wr-104c.html",
+    img: "assets/img/products/wr-104c/wr-104c-36l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
+    alt: "36L single mop wringer trolley with drain hose WR-104C, clip-on PP wringer basket and four swivel castors for schools, hospitals and warehouses, white background",
+    model: "WR-104C",
+    name: "WR-104C 36L Single Mop Wringer Trolley with Drain Hose",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -870,21 +870,21 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-106.html",
-    img: "assets/img/products/wr-106/wr-106-36l-down-press-double-mop-wringer-trolley-white-background.jpg",
-    alt: "36L down-press double mop wringer trolley WR-106 with blue clean bucket, red dirty bucket and four swivel castors for hotels, hospitals and large floors, white background",
-    model: "WR-106",
-    name: "WR-106 36L Down-Press Double Mop Wringer Trolley",
+    href: "wr-109a.html",
+    img: "assets/img/products/wr-109a/wr-109a-36l-down-press-double-mop-wringer-trolley-white-background.jpg",
+    alt: "36L down-press double mop wringer trolley WR-109A with blue clean bucket, red dirty bucket and four swivel castors for hotels, hospitals and large floors, white background",
+    model: "WR-109A",
+    name: "WR-109A 36L Down-Press Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
   },
   {
-    href: "wr-107.html",
-    img: "assets/img/products/wr-107/wr-107-50l-double-mop-wringer-trolley-white-background.jpg",
-    alt: "50L double mop wringer trolley WR-107 with red dirty bucket, blue clean bucket and yellow down-press wringer for hotel corridors, hospital wards and offices, white background",
-    model: "WR-107",
-    name: "WR-107 50L Double Mop Wringer Trolley",
+    href: "wr-110a.html",
+    img: "assets/img/products/wr-110a/wr-110a-50l-double-mop-wringer-trolley-white-background.jpg",
+    alt: "50L double mop wringer trolley WR-110A with red dirty bucket, blue clean bucket and yellow down-press wringer for hotel corridors, hospital wards and offices, white background",
+    model: "WR-110A",
+    name: "WR-110A 50L Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
@@ -1160,11 +1160,11 @@ window.FELI_PRODUCTS = [
     parent: "dustbin"
   },
   {
-    href: "wr-108.html",
-    img: "assets/img/products/wr-108/wr-108-35l-down-press-double-mop-wringer-trolley-white-background.jpg",
-    alt: "35L down-press double mop wringer trolley WR-108 with yellow wash bucket, red wringer insert, blue second bucket and black base platform for hotels, hospitals and schools, white background",
-    model: "WR-108",
-    name: "WR-108 35L/15/4L Down-Press Double Mop Wringer Trolley",
+    href: "wr-111a.html",
+    img: "assets/img/products/wr-111a/wr-111a-35l-down-press-double-mop-wringer-trolley-white-background.jpg",
+    alt: "35L down-press double mop wringer trolley WR-111A with yellow wash bucket, red wringer insert, blue second bucket and black base platform for hotels, hospitals and schools, white background",
+    model: "WR-111A",
+    name: "WR-111A 35L/15/4L Down-Press Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
