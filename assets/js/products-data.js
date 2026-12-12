@@ -820,6 +820,16 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
+    href: "wr-107b.html",
+    img: "assets/img/products/wr-107b/wr-107b-28l-down-press-double-mop-wringer-trolley-white-background.jpg",
+    alt: "28L down-press double mop wringer trolley WR-107B with yellow wash bucket, blue rinse bucket and black steel frame on four swivel castors for hotels and hospitals, white background",
+    model: "WR-107B",
+    name: "WR-107B 28L Down-Press Double Mop Wringer Trolley",
+    group: "pl",
+    cat: "wringer-trolley",
+    parent: "wringer-trolley"
+  },
+  {
     href: "wr-109a.html",
     img: "assets/img/products/wr-109a/wr-109a-36l-down-press-double-mop-wringer-trolley-white-background.jpg",
     alt: "36L down-press double mop wringer trolley WR-109A with blue clean bucket, red dirty bucket and four swivel castors for hotels, hospitals and large floors, white background",
