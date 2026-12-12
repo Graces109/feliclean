@@ -1161,7 +1161,7 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ss-103.html",
-    img: "assets/img/products/ss-103/ss-103a-5l-stainless-steel-pedal-dustbin-white-background.jpg",
+    img: "assets/img/products/ss-103/ss-103-3-sizes-5l-12l-18l-stainless-steel-pedal-dustbin-white-background.jpg",
     alt: "SS-103A 5L slim brushed stainless steel pedal dustbin for the gap beside a toilet, soft-close lid and foot pedal, white background",
     model: "SS-103A / SS-103B / SS-103C",
     name: "SS-103 Slim Stainless Steel Pedal Dustbin 5L / 12L / 18L",
