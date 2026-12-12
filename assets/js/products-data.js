@@ -1130,21 +1130,11 @@ window.FELI_PRODUCTS = [
     parent: "dustbin"
   },
   {
-    href: "wr-111b.html",
-    img: "assets/img/products/wr-111b/wr-111b-35l-15l-down-press-double-mop-wringer-trolley-white-background.jpg",
-    alt: "WR-111B 35L/15L down-press double mop wringer trolley with yellow outer bucket, red clean water insert and black handle for hotel bathrooms and clinics, white background",
-    model: "WR-111B",
-    name: "WR-111B 35L/15L Down-Press Double Mop Wringer Trolley",
-    group: "pl",
-    cat: "wringer-trolley",
-    parent: "wringer-trolley"
-  },
-  {
-    href: "wr-111a.html",
-    img: "assets/img/products/wr-111a/wr-111a-35l-down-press-double-mop-wringer-trolley-white-background.jpg",
-    alt: "35L down-press double mop wringer trolley WR-111A with yellow wash bucket, red wringer insert, blue second bucket and black base platform for hotels, hospitals and schools, white background",
-    model: "WR-111A",
-    name: "WR-111A 35L/15/4L Down-Press Double Mop Wringer Trolley",
+    href: "wr-111.html",
+    img: "assets/img/products/wr-111/wr-111-35l-double-mop-wringer-trolley-main-2-models.jpg",
+    alt: "WR-111A and WR-111B 35L down-press double bucket mop wringer trolleys side by side, WR-111A on a black base platform with a blue second bucket and WR-111B as a bucket within bucket, both with yellow wash bucket, red wringer insert and four castors, white background",
+    model: "WR-111A / WR-111B",
+    name: "WR-111A / WR-111B 35L Down-Press Double Mop Wringer Trolley",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
