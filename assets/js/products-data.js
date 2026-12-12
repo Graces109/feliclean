@@ -1150,6 +1150,16 @@ window.FELI_PRODUCTS = [
     parent: "dustbin"
   },
   {
+    href: "wr-111b.html",
+    img: "assets/img/products/wr-111b/wr-111b-35l-15l-down-press-double-mop-wringer-trolley-white-background.jpg",
+    alt: "WR-111B 35L/15L down-press double mop wringer trolley with yellow outer bucket, red clean water insert and black handle for hotel bathrooms and clinics, white background",
+    model: "WR-111B",
+    name: "WR-111B 35L/15L Down-Press Double Mop Wringer Trolley",
+    group: "pl",
+    cat: "wringer-trolley",
+    parent: "wringer-trolley"
+  },
+  {
     href: "wr-111a.html",
     img: "assets/img/products/wr-111a/wr-111a-35l-down-press-double-mop-wringer-trolley-white-background.jpg",
     alt: "35L down-press double mop wringer trolley WR-111A with yellow wash bucket, red wringer insert, blue second bucket and black base platform for hotels, hospitals and schools, white background",
