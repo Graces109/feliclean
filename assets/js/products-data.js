@@ -378,8 +378,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ca-105.html",
-    img: "assets/img/products/ca-105/ca105-01.jpg",
-    alt: "CA-105 small upright caution board, NO SMOKING",
+    img: "assets/img/products/ca-105/ca-105f-caution-wet-floor-upright-caution-board.jpg",
+    alt: "CA-105F caution wet floor upright caution board for hotels and public sites",
     model: "CA-105",
     name: "CA-105 Small Upright Caution Board",
     group: "pl",
