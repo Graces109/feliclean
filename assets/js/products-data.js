@@ -850,21 +850,11 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-110b.html",
-    img: "assets/img/products/wr-110b/wr-110b-50l-double-mop-wringer-trolley-white-background.jpg",
-    alt: "50L double mop wringer trolley WR-110B with stainless frame, red and blue buckets, yellow wringer, waste bag and wire basket for hotel housekeeping, white background",
-    model: "WR-110B",
-    name: "WR-110B 50L Double Mop Wringer Trolley",
-    group: "pl",
-    cat: "wringer-trolley",
-    parent: "wringer-trolley"
-  },
-  {
-    href: "wr-110a.html",
-    img: "assets/img/products/wr-110a/wr-110a-50l-double-mop-wringer-trolley-white-background.jpg",
-    alt: "50L double mop wringer trolley WR-110A with red dirty bucket, blue clean bucket and yellow down-press wringer for hotel corridors, hospital wards and offices, white background",
-    model: "WR-110A",
-    name: "WR-110A 50L Double Mop Wringer Trolley",
+    href: "wr-110.html",
+    img: "assets/img/products/wr-110/wr-110-50l-double-mop-wringer-trolley-main-2-models.jpg",
+    alt: "50L double bucket mop wringer trolley in two builds, WR-110A on a chrome tubular frame and WR-110B on a stainless frame with yellow waste bag and wire basket, red dirty and blue clean buckets, white background",
+    model: "WR-110A / WR-110B",
+    name: "50L Double Bucket Mop Wringer Trolley (WR-110A / WR-110B)",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
