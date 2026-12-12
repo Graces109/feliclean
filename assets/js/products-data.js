@@ -338,8 +338,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ca-101.html",
-    img: "assets/img/products/ca-101/ca101-07.jpg",
-    alt: "CA-101 small shape A caution board, CAUTION WET FLOOR",
+    img: "assets/img/products/ca-101/ca-101b-caution-wet-floor-a-frame-caution-board.jpg",
+    alt: "CA-101B caution wet floor A-frame caution board for hotels and restaurants",
     model: "CA-101",
     name: "CA-101 Small Shape of A Caution Board",
     group: "pl",
