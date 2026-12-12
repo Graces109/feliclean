@@ -1141,8 +1141,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ss-101.html",
-    img: "assets/img/products/ss-101/ss-101a-5l-stainless-steel-pedal-dustbin-white-background.jpg",
-    alt: "SS-101A 5L brushed stainless steel pedal dustbin with soft-close lid, foot pedal and black base ring, white background",
+    img: "assets/img/products/ss-101/ss-101-4-sizes-5l-8l-10l-13l-stainless-steel-pedal-dustbin-white-background.jpg",
+    alt: "SS-101 stainless steel pedal dustbin family in four sizes 5L 8L 10L 13L side by side, brushed stainless steel body with soft-close lid and black base ring",
     model: "SS-101A / SS-101B / SS-101C / SS-101D",
     name: "SS-101 Stainless Steel Pedal Dustbin 5L / 8L / 10L / 13L",
     group: "pl",
