@@ -5174,3 +5174,9 @@ section,
 @media (max-width: 576px) {
   .pdp-variants { grid-template-columns: 1fr; }
 }
+
+/* keep the thumbnail strip from widening the page on small screens */
+.pdp-left,
+.pdp-info,
+.pdp-gallery { min-width: 0; }
+.pdp-thumbs { max-width: 100%; }

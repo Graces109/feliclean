@@ -840,31 +840,11 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-109c.html",
-    img: "assets/img/products/wr-109c/wr-109c-36l-down-press-double-mop-wringer-trolley-white-background.jpg",
-    alt: "36L down-press double mop wringer trolley WR-109C with grey steel chassis, loop handle, red dirty bucket and blue clean bucket for contract cleaners, hospitals and hotels, white background",
-    model: "WR-109C",
-    name: "WR-109C 36L Down-Press Double Mop Wringer Trolley",
-    group: "pl",
-    cat: "wringer-trolley",
-    parent: "wringer-trolley"
-  },
-  {
-    href: "wr-109b.html",
-    img: "assets/img/products/wr-109b/wr-109b-36l-down-press-double-mop-wringer-trolley-white-background.jpg",
-    alt: "36L down-press double mop wringer trolley WR-109B with blue clean bucket, red dirty bucket and grey chassis on four swivel castors for hospitals and hotels, white background",
-    model: "WR-109B",
-    name: "WR-109B 36L Down-Press Double Mop Wringer Trolley",
-    group: "pl",
-    cat: "wringer-trolley",
-    parent: "wringer-trolley"
-  },
-  {
-    href: "wr-109a.html",
-    img: "assets/img/products/wr-109a/wr-109a-36l-down-press-double-mop-wringer-trolley-white-background.jpg",
-    alt: "36L down-press double mop wringer trolley WR-109A with blue clean bucket, red dirty bucket and four swivel castors for hotels, hospitals and large floors, white background",
-    model: "WR-109A",
-    name: "WR-109A 36L Down-Press Double Mop Wringer Trolley",
+    href: "wr-109.html",
+    img: "assets/img/products/wr-109/wr-109-36l-double-mop-wringer-trolley-main-3-models.jpg",
+    alt: "36L double bucket mop wringer trolley in three builds, WR-109A compact PP base with stainless push handle, WR-109B low wide grey chassis and WR-109C 90 cm loop-handle steel chassis, blue clean and red dirty buckets, white background",
+    model: "WR-109A / WR-109B / WR-109C",
+    name: "36L Double Bucket Mop Wringer Trolley (WR-109A / WR-109B / WR-109C)",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
