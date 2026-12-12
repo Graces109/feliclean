@@ -5140,3 +5140,37 @@ section,
 
 /* 内页绿色横幅标题沿用白色（全局 h1 默认黑色，会压绿底） */
 .page-header h1 { color: #ffffff; }
+
+/* ===== Multi-attribute SKU: variant selector on the product detail page ===== */
+.pdp-variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin: 0 0 20px;
+}
+.pdp-variant {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1.5px solid #e7e9ee;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
+}
+.pdp-variant:hover { border-color: #d6dae1; }
+.pdp-variant.is-active {
+  border-color: #ffc107;
+  background: #fffdf4;
+  box-shadow: 0 0 0 3px rgba(255, 193, 7, .16);
+}
+.pdp-variant .pv-code { font-size: 15px; font-weight: 800; color: #111; letter-spacing: .3px; }
+.pdp-variant .pv-name { font-size: 13px; font-weight: 700; color: #1f2937; }
+.pdp-variant .pv-note { font-size: 12px; color: #6b7280; line-height: 1.45; }
+.pdp-variant.is-active .pv-code { color: #b45309; }
+@media (max-width: 576px) {
+  .pdp-variants { grid-template-columns: 1fr; }
+}
