@@ -830,6 +830,16 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
+    href: "wr-104b.html",
+    img: "assets/img/products/wr-104b/wr-104b-36l-single-mop-wringer-trolley.jpg",
+    alt: "36L single mop wringer trolley WR-104B in yellow with lift-off grid wringer basket, blue grip handle and four swivel castors for schools, hospitals and warehouses",
+    model: "WR-104B",
+    name: "WR-104B 36L Single Mop Wringer Trolley",
+    group: "pl",
+    cat: "wringer-trolley",
+    parent: "wringer-trolley"
+  },
+  {
     href: "wr-104c.html",
     img: "assets/img/products/wr-104c/wr-104c-36l-single-mop-wringer-trolley-with-drain-hose-white-background.jpg",
     alt: "36L single mop wringer trolley with drain hose WR-104C, clip-on PP wringer basket and four swivel castors for schools, hospitals and warehouses, white background",
