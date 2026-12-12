@@ -1151,8 +1151,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ss-102.html",
-    img: "assets/img/products/ss-102/ss-102a-16l-stainless-steel-pedal-dustbin-white-background.jpg",
-    alt: "SS-102A 16L brushed stainless steel pedal dustbin with soft-close lid and foot pedal for kitchens and pantries, white background",
+    img: "assets/img/products/ss-102/ss-102-3-sizes-16l-20l-27l-stainless-steel-pedal-dustbin-white-background.jpg",
+    alt: "SS-102 stainless steel pedal dustbin family in three sizes 16L 20L 27L side by side, brushed stainless steel body with soft-close lid and black base ring",
     model: "SS-102A / SS-102B / SS-102C",
     name: "SS-102 Large Stainless Steel Pedal Dustbin 16L / 20L / 27L",
     group: "pl",
