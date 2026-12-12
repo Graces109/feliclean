@@ -1189,4 +1189,14 @@ window.FELI_PRODUCTS = [
     cat: "stainless-steel-dustbin",
     parent: "stainless-steel-dustbin"
   },
+  {
+    href: "msd-105.html",
+    img: "assets/img/products/msd-105/msd-105-4-colours-10l-stainless-steel-room-trash-bin-white-background.jpg",
+    alt: "MSD-105 10L open top stainless steel room trash bin in champagne gold, copper, silver and two-tone, for hotel guest rooms and bathrooms, white background",
+    model: "MSD-105",
+    name: "MSD-105 10L Room Trash Bin",
+    group: "pl",
+    cat: "stainless-steel-dustbin",
+    parent: "stainless-steel-dustbin"
+  },
 ];
