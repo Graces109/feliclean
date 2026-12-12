@@ -800,21 +800,11 @@ window.FELI_PRODUCTS = [
     parent: "wringer-trolley"
   },
   {
-    href: "wr-105a.html",
-    img: "assets/img/products/wr-105a/wr-105a-20l-single-mop-wringer-trolley-white-background.jpg",
-    alt: "20L single mop wringer trolley WR-105A with down-press wringer and four iron castors for hotel rooms, clinics and offices, white background",
-    model: "WR-105A",
-    name: "WR-105A 20L Single Mop Wringer Trolley",
-    group: "pl",
-    cat: "wringer-trolley",
-    parent: "wringer-trolley"
-  },
-  {
-    href: "wr-105b.html",
-    img: "assets/img/products/wr-105b/wr-105b-20l-single-mop-wringer-trolley-white-background.jpg",
-    alt: "20L single mop wringer trolley WR-105B with down-press wringer and four plastic castors for hotel rooms, clinics and offices, white background",
-    model: "WR-105B",
-    name: "WR-105B 20L Single Mop Wringer Trolley with Plastic Castors",
+    href: "wr-105.html",
+    img: "assets/img/products/wr-105/wr-105-20l-single-mop-wringer-trolley-main.jpg",
+    alt: "20L single mop wringer trolley WR-105A on iron castors and WR-105B on plastic castors, compact mop bucket with down-press wringer and partition for hotel rooms, clinics and offices, white background",
+    model: "WR-105A / WR-105B",
+    name: "20L Single Mop Wringer Trolley (WR-105A / WR-105B)",
     group: "pl",
     cat: "wringer-trolley",
     parent: "wringer-trolley"
