@@ -358,8 +358,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "ca-103.html",
-    img: "assets/img/products/ca-103/ca103-01.jpg",
-    alt: "CA-103 The Shape of A caution board, NO PARKING",
+    img: "assets/img/products/ca-103/ca-103c-out-of-service-a-frame-caution-board.jpg",
+    alt: "CA-103C out of service A-frame caution board for hotels and public sites",
     model: "CA-103",
     name: "CA-103 The Shape of A Caution Board",
     group: "pl",
