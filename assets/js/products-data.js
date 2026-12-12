@@ -862,9 +862,9 @@ window.FELI_PRODUCTS = [
   {
     href: "pst-101.html",
     img: "assets/img/products/pst-101/pst-101-six-colour-round-storage-bin-no-castors-white-background.jpg",
-    alt: "Round storage bin PST-101 in yellow, green and blue with lid and rim ears standing on the floor with no castors and no base platform, plastic storage bin in capacities from 23L to 208L for hotels, restaurants and laundry rooms, white background",
-    model: "PST-101",
-    name: "PST-101 Round Storage Bin",
+    alt: "Round storage bin ST-101 in yellow, green and blue with lid and rim ears standing on the floor with no castors and no base platform, plastic storage bin in capacities from 23L to 208L for hotels, restaurants and laundry rooms, white background",
+    model: "ST-101",
+    name: "ST-101 Round Storage Bin",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -872,9 +872,9 @@ window.FELI_PRODUCTS = [
   {
     href: "pst-102.html",
     img: "assets/img/products/pst-102/pst-102-wheeled-round-storage-bin-six-colour-white-background.jpg",
-    alt: "PST-102 wheeled round storage bin with wheel base in yellow, green and blue, lidded body with rim ears on four swivel castors, plastic storage bin from 23L to 208L for hotels, restaurant kitchens, hospitals and laundry rooms, white background",
-    model: "PST-102",
-    name: "PST-102 Round Storage Bin with Wheel Base",
+    alt: "ST-102 wheeled round storage bin with wheel base in yellow, green and blue, lidded body with rim ears on four swivel castors, plastic storage bin from 23L to 208L for hotels, restaurant kitchens, hospitals and laundry rooms, white background",
+    model: "ST-102",
+    name: "ST-102 Round Storage Bin with Wheel Base",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -882,9 +882,9 @@ window.FELI_PRODUCTS = [
   {
     href: "pst-103.html",
     img: "assets/img/products/pst-103/pst-103-dark-grey-round-storage-bin-40l-80l-white-background.jpg",
-    alt: "PST-103 dark grey round storage bin in 40L and 80L without base or castors, lidded body with rim ears standing flat on the floor, plastic storage bin for hotel housekeeping, restaurant kitchens and laundry rooms, white background",
-    model: "PST-103",
-    name: "PST-103 Round Storage Bin without Base",
+    alt: "ST-103 dark grey round storage bin in 40L and 80L without base or castors, lidded body with rim ears standing flat on the floor, plastic storage bin for hotel housekeeping, restaurant kitchens and laundry rooms, white background",
+    model: "ST-103",
+    name: "ST-103 Round Storage Bin without Base",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -892,19 +892,19 @@ window.FELI_PRODUCTS = [
   {
     href: "pst-104.html",
     img: "assets/img/products/pst-104/pst-104-dark-grey-round-storage-bin-80l-120l-168l-white-background.jpg",
-    alt: "PST-104 dark grey round storage bin with wheel base in 80L, 120L and 168L, lidded body on a base platform with four swivel castors, plastic storage bin for hotels, airports, hot spring resorts and factories, white background",
-    model: "PST-104",
-    name: "PST-104 Round Storage Bin with Wheel Base",
+    alt: "ST-104 dark grey round storage bin with wheel base in 80L, 120L and 168L, lidded body on a base platform with four swivel castors, plastic storage bin for hotels, airports, hot spring resorts and factories, white background",
+    model: "ST-104",
+    name: "ST-104 Round Storage Bin with Wheel Base",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
   },
   {
     href: "pst-105.html",
-    img: "assets/img/products/pst-105/pst-105-120l-half-round-head-dustbin-with-ashtray-dark-grey-white-background.jpg",
-    alt: "PST-105-120 120L half round head dustbin with built-in ashtray in dark grey, push flap entry with PUSH arrow and side rim ears, plastic litter bin for hotel lobbies, airports, hot spring pool decks and factories, white background",
-    model: "PST-105-120",
-    name: "PST-105-120 120L Half Round Head Dustbin with Ashtray",
+    img: "assets/img/products/pst-105/st-105-120l-half-round-head-dustbin-with-ashtray-black-white-background.jpg",
+    alt: "ST-105 120L half round head dustbin with built-in ashtray in black, push flap entry with PUSH arrow and side rim ears, plastic litter bin for hotel lobbies, airports, hot spring pool decks and factories, white background",
+    model: "ST-105",
+    name: "ST-105 120L Half Round Head Dustbin with Ashtray",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"
@@ -912,9 +912,9 @@ window.FELI_PRODUCTS = [
   {
     href: "pst-106.html",
     img: "assets/img/products/pst-106/pst-106-120l-funnel-dustbin-dark-grey-white-background.jpg",
-    alt: "PST-106-120 120L funnel dustbin in dark grey with lift-off lid and round funnel opening, two side rim ears, plastic waste bin for hotel back-of-house, airports, hot spring pool decks and factories, white background",
-    model: "PST-106-120",
-    name: "PST-106-120 120L Funnel Dustbin",
+    alt: "ST-106 120L funnel dustbin in dark grey with lift-off lid and round funnel opening, two side rim ears, plastic waste bin for hotel back-of-house, airports, hot spring pool decks and factories, white background",
+    model: "ST-106",
+    name: "ST-106 120L Funnel Dustbin",
     group: "pl",
     cat: "storage-bin",
     parent: "storage-bin"

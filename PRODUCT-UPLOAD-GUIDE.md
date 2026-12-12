@@ -254,7 +254,7 @@ git push origin master:main
 | WR-106 | 36L Down-Press Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-106.html` |
 | WR-107 | 50L Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-107.html` |
 | WR-108 | 35L/15/4L Down-Press Double Mop Wringer Trolley | pl | wringer-trolley | wringer-trolley | `wr-108.html` |
-| PST-101 | Round Storage Bin | pl | storage-bin | storage-bin | `pst-101.html` |
+| ST-101 | Round Storage Bin | pl | storage-bin | storage-bin | `pst-101.html` |
 
 ---
 
