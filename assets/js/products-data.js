@@ -1399,4 +1399,104 @@ window.FELI_PRODUCTS = [
     cat: "tool-bucket",
     parent: "tool-bucket"
   },
+  {
+    href: "3-tier-plastic-cleaning-cart-mu-101.html",
+    img: "assets/img/products/3-tier-plastic-cleaning-cart-mu-101/mu-101-3-tier-plastic-cleaning-cart-black-white-background.jpg",
+    alt: "MU-101 3-tier black plastic cleaning cart with two shelves and swivel castors for hotel corridors and restaurants",
+    model: "MU-101",
+    name: "MU-101 3-Tier Plastic Cleaning Cart",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "cleaning-cart-with-wringer-holder-mu-102.html",
+    img: "assets/img/products/cleaning-cart-with-wringer-holder-mu-102/mu-102-cleaning-cart-with-wringer-holder-black-white-background.jpg",
+    alt: "MU-102 black plastic cleaning cart with tray top and side mop wringer holder for hotel housekeeping",
+    model: "MU-102",
+    name: "MU-102 Cleaning Cart with Wringer Holder",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "folding-platform-truck-mu-103.html",
+    img: "assets/img/products/folding-platform-truck-mu-103/mu-103-folding-platform-trucks-black-white-background.jpg",
+    alt: "MU-103A and MU-103B black folding platform trucks with flat decks and fold-down handles for hotels and warehouses",
+    model: "MU-103A / MU-103B",
+    name: "MU-103A / MU-103B Folding Platform Truck",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "plastic-gathering-bin-mu-104.html",
+    img: "assets/img/products/plastic-gathering-bin-mu-104/mu-104-small-and-large-plastic-gathering-bins-black-white-background.jpg",
+    alt: "MU-104S small and MU-104L large black plastic gathering bins with rim edges for service cart collection",
+    model: "MU-104S / MU-104L",
+    name: "MU-104S / MU-104L Plastic Gathering Bin",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "large-3-tier-cleaning-cart-mu-106.html",
+    img: "assets/img/products/large-3-tier-cleaning-cart-mu-106/mu-106-large-3-tier-cleaning-carts-five-builds-white-background.jpg",
+    alt: "MU-106A to MU-106E large 3-tier plastic cleaning carts in blue-grey, light grey and black for hotels and hospitals",
+    model: "MU-106A to MU-106E",
+    name: "MU-106A to MU-106E Large 3-Tier Cleaning Cart",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "compact-3-tier-cleaning-cart-mu-107.html",
+    img: "assets/img/products/compact-3-tier-cleaning-cart-mu-107/mu-107-compact-3-tier-cleaning-carts-five-builds-white-background.jpg",
+    alt: "MU-107A to MU-107E compact 3-tier plastic cleaning carts in blue-grey, light grey and black for clinics and small hotels",
+    model: "MU-107A to MU-107E",
+    name: "MU-107A to MU-107E Compact 3-Tier Cleaning Cart",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "standard-cleaning-cart-with-bag-mu-113.html",
+    img: "assets/img/products/standard-cleaning-cart-with-bag-mu-113/mu-113-standard-cleaning-carts-six-builds-white-background.jpg",
+    alt: "MU-113A to MU-113F standard plastic cleaning carts with collection bags and tool trays for hotel housekeeping",
+    model: "MU-113A to MU-113F",
+    name: "MU-113A to MU-113F Standard Cleaning Cart with Bag",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "heavy-duty-cleaning-cart-with-cover-mu-114.html",
+    img: "assets/img/products/heavy-duty-cleaning-cart-with-cover-mu-114/mu-114-heavy-duty-cleaning-carts-three-builds-white-background.jpg",
+    alt: "MU-114A grey, MU-114B black with cover and MU-114C blue with bucket heavy duty plastic cleaning carts for hotels",
+    model: "MU-114A to MU-114C",
+    name: "MU-114A to MU-114C Heavy Duty Cleaning Cart with Cover",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "cleaning-cart-with-cover-and-bucket-mu-115.html",
+    img: "assets/img/products/cleaning-cart-with-cover-and-bucket-mu-115/mu-115-cleaning-carts-with-cover-and-bucket-white-background.jpg",
+    alt: "MU-115A, MU-115B and MU-115C black plastic cleaning carts with covers and wringer buckets for hotel housekeeping",
+    model: "MU-115A to MU-115C",
+    name: "MU-115A to MU-115C Cleaning Cart with Cover and Bucket",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
+  {
+    href: "hotel-housekeeping-cart-mu-116.html",
+    img: "assets/img/products/hotel-housekeeping-cart-mu-116/mu-116-hotel-housekeeping-carts-six-builds-white-background.jpg",
+    alt: "MU-116A to MU-116F hotel housekeeping carts with lockable cabinets, waste bags and bucket bases for guest floors",
+    model: "MU-116A to MU-116F",
+    name: "MU-116A to MU-116F Hotel Housekeeping Cart",
+    group: "sc",
+    cat: "multipurpose-cleaning-cart",
+    parent: "multipurpose-cleaning-cart"
+  },
 ];
