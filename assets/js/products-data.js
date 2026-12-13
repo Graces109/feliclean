@@ -660,7 +660,7 @@ window.FELI_PRODUCTS = [
     parent: "blower"
   },
   {
-    href: "a-101-154rpm-floor-brush-a-101.html",
+    href: "154rpm-floor-brush-a-101.html",
     img: "assets/img/products/a-101/a-101b-154rpm-floor-brush-17-inch-black-bristle-white-background.jpg",
     alt: "154rpm floor brush A-101 disc brush for single-disc floor scrubber and polisher, black bristle, 17 inch standard with 18 and 13 inch sizes, white background",
     model: "A-101",
@@ -670,7 +670,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-102-154rpm-carpet-brush-a-102.html",
+    href: "154rpm-carpet-brush-a-102.html",
     img: "assets/img/products/a-102/a-102b-154rpm-carpet-brush-two-tone-bristle-white-background.jpg",
     alt: "154rpm carpet brush A-102 rotary brush for carpet extractor and buffer, white inner and black outer bristle, 17 inch standard with 18 and 13 inch sizes, white background",
     model: "A-102",
@@ -680,7 +680,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-103-154rpm-pad-holder-a-103.html",
+    href: "154rpm-pad-holder-a-103.html",
     img: "assets/img/products/a-103/a-103b-154rpm-pad-holder-studded-grip-face-white-background.jpg",
     alt: "154rpm pad holder A-103 drive pad holder with studded grip face for floor scrubber and buffer pads, 17 inch standard with 18 inch A-103A, white background",
     model: "A-103",
@@ -690,7 +690,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-104-175rpm-floor-brush-a-104.html",
+    href: "175rpm-floor-brush-a-104.html",
     img: "assets/img/products/a-104/a-104b-175rpm-floor-brush-black-bristle-white-background.jpg",
     alt: "175rpm floor brush A-104 rotary scrub brush with dense black bristle for 175 rpm floor machine and buffer, 17 inch standard with 18 inch A-104A, white background",
     model: "A-104",
@@ -700,7 +700,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-105-175rpm-carpet-brush-a-105.html",
+    href: "175rpm-carpet-brush-a-105.html",
     img: "assets/img/products/a-105/a-105b-175rpm-carpet-brush-two-tone-bristle-white-background.jpg",
     alt: "175rpm carpet brush A-105 rotary carpet brush with white inner and black outer bristle for 175 rpm floor machine carpet shampoo, 17 inch standard with 18 inch A-105A, white background",
     model: "A-105",
@@ -710,7 +710,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-106-175rpm-pad-holder-a-106.html",
+    href: "175rpm-pad-holder-a-106.html",
     img: "assets/img/products/a-106/a-106b-175rpm-pad-holder-studded-grip-face-white-background.jpg",
     alt: "175rpm pad holder A-106 pad driver with studded grip face for 175 rpm floor machine and buffer pads, 17 inch standard with 18 inch A-106A, white background",
     model: "A-106",
@@ -720,7 +720,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-107-burnish-plate-a-107.html",
+    href: "burnish-plate-a-107.html",
     img: "assets/img/products/a-107/a-107-20-inch-burnish-plate-white-background.jpg",
     alt: "20 inch burnish plate A-107 with textured burnishing face and blue centre hub with six screws for a high speed floor burnisher, white background",
     model: "A-107",
@@ -730,7 +730,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-108-white-floor-pad-a-108.html",
+    href: "white-floor-pad-a-108.html",
     img: "assets/img/products/a-108/a-108-white-floor-pad-17-20-inch-white-background.jpg",
     alt: "white floor pad A-108 white non-woven buffing pad for single disc floor machine and buffer polishing, 17 inch standard with 20 inch A-108A, white background",
     model: "A-108",
@@ -740,7 +740,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-109-red-floor-pad-a-109.html",
+    href: "red-floor-pad-a-109.html",
     img: "assets/img/products/a-109/a-109-red-floor-pad-17-20-inch-white-background.jpg",
     alt: "red floor pad A-109 red non-woven scrubbing pad for single disc floor machine scrubbing and spray buffing, 17 inch standard with 20 inch A-109A, white background",
     model: "A-109",
@@ -750,7 +750,7 @@ window.FELI_PRODUCTS = [
     parent: "equipment-accessories"
   },
   {
-    href: "a-110-black-floor-pad-a-110.html",
+    href: "black-floor-pad-a-110.html",
     img: "assets/img/products/a-110/a-110-black-floor-pad-17-20-inch-white-background.jpg",
     alt: "black floor pad A-110 black non-woven stripping pad for single disc floor machine stripping old finish before recoating, 17 inch standard with 20 inch A-110A, white background",
     model: "A-110",

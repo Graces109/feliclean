@@ -1,7 +1,7 @@
 /* Give the last BreadcrumbList item on each product page the canonical
  * "MODEL + Product Name" from the registry (assets/js/products-data.js).
  * If the crumb shows a variant model that differs from the registry model
- * (a-101-154rpm-floor-brush-a-101.html shows A-101B), the variant is kept and the registry name's model
+ * (154rpm-floor-brush-a-101.html shows A-101B), the variant is kept and the registry name's model
  * prefix is swapped for it, e.g. "A-101B 154rpm Floor Brush".
  * Idempotent. Usage: node tools/fix-breadcrumb-ld.js
  */
