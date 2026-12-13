@@ -1219,4 +1219,184 @@ window.FELI_PRODUCTS = [
     cat: "stainless-steel-dustbin",
     parent: "stainless-steel-dustbin"
   },
+  {
+    href: "to-101.html",
+    img: "assets/img/products/to-101/to-101-plastic-ashtray-dustbin-20l-beige-and-black-white-background.jpg",
+    alt: "TO-101 20L plastic ashtray dustbin in beige and black with a stainless ashtray bowl, for hotel entrances and lobbies",
+    model: "TO-101",
+    name: "TO-101 Plastic Ashtray Dustbin",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-102.html",
+    img: "assets/img/products/to-102/to-102-little-buckets-8l-blue-and-4l-yellow-white-background.jpg",
+    alt: "TO-102A 8L blue and TO-102B 4L yellow little buckets for guest room and office cleaning",
+    model: "TO-102A / TO-102B",
+    name: "TO-102A / TO-102B Little Buckets",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-103.html",
+    img: "assets/img/products/to-103/to-103-clean-bucket-35-5cm-and-45cm-white-background.jpg",
+    alt: "TO-103A 35.5cm and TO-104A 45cm yellow plastic clean buckets with wire handles for floor cleaning",
+    model: "TO-103A / TO-104A",
+    name: "TO-103A / TO-104A Clean Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-104.html",
+    img: "assets/img/products/to-104/to-104-waxing-bucket-with-castors-yellow-white-background.jpg",
+    alt: "TO-104 waxing bucket in yellow with four castors, down-press wringer and wire handle for floor polishing",
+    model: "TO-104",
+    name: "TO-104 Waxing Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-105.html",
+    img: "assets/img/products/to-105/to-105-buckets-18l-and-25l-red-and-blue-white-background.jpg",
+    alt: "TO-105A to TO-105D plastic buckets in 18L and 25L, red and blue, for hotel and hospital cleaning",
+    model: "TO-105A / B / C / D",
+    name: "TO-105A / B / C / D 18 / 25 Litre Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-106.html",
+    img: "assets/img/products/to-106/to-106-towel-box-4-colours-white-background.jpg",
+    alt: "TO-106 plastic towel boxes in cream, green, blue and pink for hotel bathrooms and housekeeping carts",
+    model: "TO-106",
+    name: "TO-106 Towel Box",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-107.html",
+    img: "assets/img/products/to-107/to-107-4l-square-barrel-4-colours-white-background.jpg",
+    alt: "TO-107 4L square barrels in red, green, blue and yellow for hotel guest rooms and offices",
+    model: "TO-107",
+    name: "TO-107 4 Litre Square Barrel",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-108.html",
+    img: "assets/img/products/to-108/to-108-6l-square-barrel-4-colours-with-lids-white-background.jpg",
+    alt: "TO-108 6L square barrels with lids and metal handles in red, green, blue and yellow for hotel rooms and kitchens",
+    model: "TO-108",
+    name: "TO-108 6 Litre Square Barrel",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-109.html",
+    img: "assets/img/products/to-109/to-109-6-5l-multi-grid-bucket-navy-white-background.jpg",
+    alt: "TO-109 6.5L navy multi grid bucket with divided compartments for housekeeping cloths and bottles",
+    model: "TO-109",
+    name: "TO-109 Multi Grid Buckets",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-110.html",
+    img: "assets/img/products/to-110/to-110-hand-held-tool-buckets-black-and-grey-white-background.jpg",
+    alt: "TO-110A black and TO-110B grey hand-held tool buckets with divided bays for cleaning and maintenance teams",
+    model: "TO-110A / TO-110B",
+    name: "TO-110A / TO-110B Hand-held Tool Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-111.html",
+    img: "assets/img/products/to-111/to-111-22l-twin-bucket-grey-white-background.jpg",
+    alt: "TO-111 22L grey twin bucket with two compartments and a side wringer slot for clean and dirty water",
+    model: "TO-111",
+    name: "TO-111 Twin Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-112.html",
+    img: "assets/img/products/to-112/to-112-big-tool-bucket-54cm-grey-white-background.jpg",
+    alt: "TO-112 54cm big tool bucket in grey with clear lid, multi grid interior and castors for cleaning supplies",
+    model: "TO-112",
+    name: "TO-112 Big Tool Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-113.html",
+    img: "assets/img/products/to-113/to-113-dishes-collection-trays-2-sizes-white-background.jpg",
+    alt: "TO-113A 54cm and TO-113B 71cm plastic dishes collection trays for restaurant table clearing",
+    model: "TO-113A / TO-113B",
+    name: "TO-113A / TO-113B Dishes Collection Tray",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-114.html",
+    img: "assets/img/products/to-114/to-114-youth-seats-2-models-white-background.jpg",
+    alt: "TO-114A and TO-114B polypropylene youth seats for hotel restaurants and family dining",
+    model: "TO-114A / TO-114B",
+    name: "TO-114A / TO-114B Youth Seat",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-115.html",
+    img: "assets/img/products/to-115/to-115-movable-pedal-bin-40-7cm-black-white-background.jpg",
+    alt: "TO-115 black movable pedal bin 40.7 x 33 cm with foot pedal and bottom wheels for kitchen waste",
+    model: "TO-115",
+    name: "TO-115 Movable Pedal Bin",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-116.html",
+    img: "assets/img/products/to-116/to-116-foot-ladder-black-white-background.jpg",
+    alt: "TO-116 folding foot ladder in black with two steps and non-slip feet for hotel housekeeping and kitchens",
+    model: "TO-116",
+    name: "TO-116 Foot Ladder",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-117.html",
+    img: "assets/img/products/to-117/to-117-water-buckets-10l-and-15l-white-background.jpg",
+    alt: "TO-117A 10L and TO-117B 15L grey water buckets with pouring spouts and red grip handles",
+    model: "TO-117A / TO-117B",
+    name: "TO-117A / TO-117B Water Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
+  {
+    href: "to-118.html",
+    img: "assets/img/products/to-118/to-118-14l-water-bucket-grey-white-background.jpg",
+    alt: "TO-118 14L grey water bucket with metal bail handle for hotel, kitchen and industrial cleaning",
+    model: "TO-118",
+    name: "TO-118 Water Bucket",
+    group: "pl",
+    cat: "tool-bucket",
+    parent: "tool-bucket"
+  },
 ];
