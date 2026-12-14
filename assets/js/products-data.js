@@ -1619,4 +1619,14 @@ window.FELI_PRODUCTS = [
     cat: "guest-room-service-cart",
     parent: "guest-room-service-cart"
   },
+  {
+    href: "medical-cleaning-cart-me-101.html",
+    img: "assets/img/products/medical-cleaning-cart-me-101/me-101-medical-cleaning-carts-four-models-white-background.jpg",
+    alt: "ME-101A, ME-101B, ME-101C and ME-101D medical cleaning carts with grey canvas bags and colour-coded buckets for hospital ward cleaning",
+    model: "ME-101A / ME-101B / ME-101C / ME-101D",
+    name: "ME-101 Medical Cleaning Cart with Colour-Coded Buckets",
+    group: "sc",
+    cat: "medical-cleaning-cart",
+    parent: "medical-cleaning-cart"
+  },
 ];
