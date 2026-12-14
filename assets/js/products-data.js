@@ -1899,4 +1899,34 @@ window.FELI_PRODUCTS = [
     cat: "others",
     parent: "others"
   },
+  {
+    href: "glass-cleaning-kit-b-101.html",
+    img: "assets/img/products/glass-cleaning-kit-b-101/b-101-glass-cleaning-kit-case-open.jpg",
+    alt: "B-101 glass cleaning kit in an open carry case with squeegee, washer, scraper, pole and cloths",
+    model: "B-101",
+    name: "B-101 Glass Cleaning Kit",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "glass-scraper-blades-b-102.html",
+    img: "assets/img/products/glass-scraper-blades-b-102/b-102-glass-scraper-blades-slotted-holder-stack.jpg",
+    alt: "B-102 glass scraper blades: slotted blade, clamped blade holder and stack of replacement blades",
+    model: "B-102",
+    name: "B-102 Glass Scraper Blade",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "wall-mounted-tool-holder-b-103.html",
+    img: "assets/img/products/wall-mounted-tool-holder-b-103/b-103-wall-mounted-tool-holders-2-to-5-heads.jpg",
+    alt: "B-103 wall mounted tool holders in black and blue for 2, 3, 4 and 5 cleaning tools",
+    model: "B-103",
+    name: "B-103 Wall Mounted Tool Holder",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
 ];
