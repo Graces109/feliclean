@@ -353,6 +353,13 @@
 
     var m = /[?&]v=([a-z0-9-]+)/.exec(window.location.search);
     applyVariant((m && VARIANTS[m[1]]) ? m[1] : Object.keys(VARIANTS)[0]);
+    if (!m && IMAGES[activeKey].length > 1) {
+      mainImg.src = IMAGES[activeKey][1].src;
+      mainImg.alt = IMAGES[activeKey][1].mainAlt || IMAGES[activeKey][1].alt;
+      current = 1;
+      var heroThumbs = box.querySelectorAll('.pdp-thumb');
+      if (heroThumbs[1]) { heroThumbs[0].classList.remove('active'); heroThumbs[1].classList.add('active'); }
+    }
   });
   </script>
 
