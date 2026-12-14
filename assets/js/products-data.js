@@ -1819,4 +1819,84 @@ window.FELI_PRODUCTS = [
     cat: "others",
     parent: "others"
   },
+  {
+    href: "sponge-scourer-b-104.html",
+    img: "assets/img/products/sponge-scourer-b-104/b-104-sponge-scourers-grooved-and-bone-shape.jpg",
+    alt: "B-104 sponge scourers in grooved block and bone shape for kitchen and bathroom cleaning",
+    model: "B-104",
+    name: "B-104 Sponge Scourer",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "heavy-duty-scouring-pad-b-105.html",
+    img: "assets/img/products/heavy-duty-scouring-pad-b-105/b-105-scouring-pads-flat-and-curved.jpg",
+    alt: "B-105 green scouring pads in flat sheet and curved hand pad for pots, pans and grills",
+    model: "B-105",
+    name: "B-105 Scouring Pad",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "rubber-cleaning-gloves-b-106.html",
+    img: "assets/img/products/rubber-cleaning-gloves-b-106/b-106-rubber-cleaning-gloves-medium-large.jpg",
+    alt: "B-106 yellow rubber cleaning gloves in medium and large sizes for housekeeping and kitchen work",
+    model: "B-106",
+    name: "B-106 Rubber Cleaning Gloves",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "toilet-brush-b-107.html",
+    img: "assets/img/products/toilet-brush-b-107/b-107-toilet-brushes-three-heads.jpg",
+    alt: "B-107 toilet brushes with round white, round green-white and angled blue heads for hotel bathrooms",
+    model: "B-107",
+    name: "B-107 Toilet Brush",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "long-handle-cleaning-brush-b-108.html",
+    img: "assets/img/products/long-handle-cleaning-brush-b-108/b-108-long-handle-cleaning-brushes-blue-white.jpg",
+    alt: "B-108 long handle cleaning brushes with blue and white bristles for sinks and dish washing",
+    model: "B-108",
+    name: "B-108 Long Handle Cleaning Brush",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "scrub-brush-b-109.html",
+    img: "assets/img/products/scrub-brush-b-109/b-109-scrub-brushes-grey-yellow-bristle.jpg",
+    alt: "B-109 scrub brushes with grey and yellow bristles on blue and black bodies for tiles and bathrooms",
+    model: "B-109",
+    name: "B-109 Scrub Brush",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "duster-b-110.html",
+    img: "assets/img/products/duster-b-110/b-110-dusters-microfiber-feather-radiator.jpg",
+    alt: "B-110 dusters: microfiber flat duster, grey feather duster and black radiator brush for hotel rooms",
+    model: "B-110",
+    name: "B-110 Duster",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "microfiber-duster-b-111.html",
+    img: "assets/img/products/microfiber-duster-b-111/b-111-microfiber-duster-head-and-handle.jpg",
+    alt: "B-111 microfiber duster with white soft head and pink handle for shelves and blinds",
+    model: "B-111",
+    name: "B-111 Microfiber Duster",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
 ];
