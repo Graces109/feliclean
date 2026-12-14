@@ -1729,4 +1729,94 @@ window.FELI_PRODUCTS = [
     cat: "shoe-shine-machine",
     parent: "shoe-shine-machine"
   },
+  {
+    href: "usa-high-pressure-spray-can-b-112.html",
+    img: "assets/img/products/usa-high-pressure-spray-can-b-112/b-112-usa-high-pressure-spray-cans-2l-5l-8l.jpg",
+    alt: "B-112A 2L, B-112B 5L and B-112C 8L USA high-pressure spray cans for hotel and contract cleaning",
+    model: "B-112A / B-112B / B-112C",
+    name: "B-112 USA High-Pressure Spray Can",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "plastic-trigger-spray-bottle-b-113.html",
+    img: "assets/img/products/plastic-trigger-spray-bottle-b-113/b-113-plastic-trigger-spray-bottles-550ml-500ml.jpg",
+    alt: "B-113A 550ml colour-coded trigger spray bottles and B-113B 500ml blue spray bottle for janitorial cleaning",
+    model: "B-113A / B-113B",
+    name: "B-113 Plastic Trigger Spray Bottle",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "plastic-spray-can-b-114.html",
+    img: "assets/img/products/plastic-spray-can-b-114/b-114-plastic-spray-cans-550ml-500ml.jpg",
+    alt: "B-114A 550ml white plastic spray cans and B-114B 500ml blue spray cans for housekeeping and janitorial cleaning",
+    model: "B-114A / B-114B",
+    name: "B-114 Plastic Spray Can",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "cleaning-tools-belt-b-115.html",
+    img: "assets/img/products/cleaning-tools-belt-b-115/b-115-cleaning-tools-belt.jpg",
+    alt: "B-115 adjustable cleaning tools belt with mesh pockets for hotel housekeeping and janitorial staff",
+    model: "B-115",
+    name: "B-115 Cleaning Tools Belt",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "microfiber-cleaning-towel-c-101.html",
+    img: "assets/img/products/microfiber-cleaning-towel-c-101/c-101-microfiber-cleaning-towels-250g-300g-400g.jpg",
+    alt: "C-101A 250g, C-101B 300g and C-101C 400g microfiber cleaning towels for hotel housekeeping",
+    model: "C-101A / C-101B / C-101C",
+    name: "C-101 Microfiber Cleaning Towel",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "urinal-deodorizer-screen-c-102.html",
+    img: "assets/img/products/urinal-deodorizer-screen-c-102/c-102-urinal-deodorizer-screens-three-formats.jpg",
+    alt: "C-102A urinal deodorizer set, C-102B red screen and C-102C blue and yellow urinal screens for washrooms",
+    model: "C-102A / C-102B / C-102C",
+    name: "C-102 Urinal Deodorizer Screen",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "urinal-deodorizer-block-c-103.html",
+    img: "assets/img/products/urinal-deodorizer-block-c-103/c-103-urinal-deodorizer-blocks-100g-120g.jpg",
+    alt: "C-103A 100g, C-103B 120g and C-103C 100g triangular urinal deodorizer blocks for public washrooms",
+    model: "C-103A / C-103B / C-103C",
+    name: "C-103 Urinal Deodorizer Block",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "hotel-garbage-bag-b-119a.html",
+    img: "assets/img/products/hotel-garbage-bag-b-119a/b-119a-hotel-garbage-bag-vest-and-flat-pocket.jpg",
+    alt: "B-119A hotel garbage bags in vest-pocket and flat-pocket styles for guest rooms and housekeeping carts",
+    model: "B-119A",
+    name: "B-119A Hotel Garbage Bag",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
+  {
+    href: "property-garbage-bag-b-119b.html",
+    img: "assets/img/products/property-garbage-bag-b-119b/b-119b-property-garbage-bag-flat-pocket.jpg",
+    alt: "B-119B flat-pocket property garbage bags for property management, offices and public areas",
+    model: "B-119B",
+    name: "B-119B Property Garbage Bag",
+    group: "ct",
+    cat: "others",
+    parent: "others"
+  },
 ];
