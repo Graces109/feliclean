@@ -1929,4 +1929,64 @@ window.FELI_PRODUCTS = [
     cat: "others",
     parent: "others"
   },
+  {
+    href: "standard-lobby-mop-lo-101.html",
+    img: "assets/img/products/standard-lobby-mop-lo-101/lo-101-standard-lobby-mop-16-to-42-inch.jpg",
+    alt: "LO-101 standard lobby mop range in 16, 24, 36 and 42 inch widths for hotel lobbies",
+    model: "LO-101",
+    name: "LO-101 Standard Lobby Mop",
+    group: "mo",
+    cat: "lobby-mop",
+    parent: "lobby-mop"
+  },
+  {
+    href: "luxury-lobby-mop-lo-102.html",
+    img: "assets/img/products/luxury-lobby-mop-lo-102/lo-102-luxury-lobby-mop-16-to-42-inch.jpg",
+    alt: "LO-102 luxury microfiber lobby mop range in 16, 24, 36 and 42 inch widths with golden handles",
+    model: "LO-102",
+    name: "LO-102 Luxury Lobby Mop",
+    group: "mo",
+    cat: "lobby-mop",
+    parent: "lobby-mop"
+  },
+  {
+    href: "standard-acrylic-dust-mop-lo-104.html",
+    img: "assets/img/products/standard-acrylic-dust-mop-lo-104/lo-104-standard-acrylic-dust-mop-24-and-36-inch.jpg",
+    alt: "LO-104 standard acrylic dust mop in 24 and 36 inch widths for hard floor dusting",
+    model: "LO-104",
+    name: "LO-104 Standard Acrylic Dust Mop",
+    group: "mo",
+    cat: "lobby-mop",
+    parent: "lobby-mop"
+  },
+  {
+    href: "luxury-acrylic-dust-mop-lo-105.html",
+    img: "assets/img/products/luxury-acrylic-dust-mop-lo-105/lo-105-luxury-acrylic-dust-mop-24-and-36-inch.jpg",
+    alt: "LO-105 luxury acrylic dust mop in 24 and 36 inch widths for lobby floor dusting",
+    model: "LO-105",
+    name: "LO-105 Luxury Acrylic Dust Mop",
+    group: "mo",
+    cat: "lobby-mop",
+    parent: "lobby-mop"
+  },
+  {
+    href: "dust-mop-lo-107.html",
+    img: "assets/img/products/dust-mop-lo-107/lo-107-dust-mop-52-to-132-cm.jpg",
+    alt: "LO-107 commercial dust mop range in 52.6, 71.1, 101.6 and 132.1 cm widths",
+    model: "LO-107",
+    name: "LO-107 Dust Mop",
+    group: "mo",
+    cat: "lobby-mop",
+    parent: "lobby-mop"
+  },
+  {
+    href: "stainless-steel-mop-handle-a-001.html",
+    img: "assets/img/products/stainless-steel-mop-handle-a-001/a-001-a-002-stainless-steel-mop-handle-2-and-3-section.jpg",
+    alt: "A-001 two section and A-002 three section stainless steel mop handles for lobby mops",
+    model: "A-001",
+    name: "A-001 Stainless Steel Mop Handle",
+    group: "mo",
+    cat: "lobby-mop",
+    parent: "lobby-mop"
+  },
 ];
