@@ -1529,4 +1529,94 @@ window.FELI_PRODUCTS = [
     cat: "restaurant-service-cart",
     parent: "restaurant-service-cart"
   },
+  {
+    href: "hotel-housekeeping-cart-gu-102.html",
+    img: "assets/img/products/hotel-housekeeping-cart-gu-102/gu-102-hotel-housekeeping-carts-three-models-white-background.jpg",
+    alt: "GU-102A, GU-102B and GU-102C metal hotel housekeeping carts with yellow canvas laundry bags, labelled by model, for guest floor service",
+    model: "GU-102A / GU-102B / GU-102C",
+    name: "GU-102 Hotel Housekeeping Cart with Canvas Bags",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "metal-housekeeping-cart-gu-103.html",
+    img: "assets/img/products/metal-housekeeping-cart-gu-103/gu-103-metal-housekeeping-carts-three-models-white-background.jpg",
+    alt: "GU-103A, GU-103B and GU-103C metal housekeeping carts with wood-finish cabinets and brown canvas bags, labelled by model, for hotel guest floors",
+    model: "GU-103A / GU-103B / GU-103C",
+    name: "GU-103 Metal Housekeeping Cart with Wood Cabinet",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "round-tube-linen-truck-gu-107.html",
+    img: "assets/img/products/round-tube-linen-truck-gu-107/gu-107-round-tube-linen-truck-blue-canvas-white-background.jpg",
+    alt: "GU-107 round tube linen truck with a deep blue canvas bag and four castors for hotel guest floor linen collection and laundry sorting",
+    model: "GU-107",
+    name: "GU-107 Round Tube Linen Truck",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "compact-round-tube-linen-truck-gu-108.html",
+    img: "assets/img/products/compact-round-tube-linen-truck-gu-108/gu-108-compact-round-tube-linen-truck-blue-canvas-white-background.jpg",
+    alt: "GU-108 compact round tube linen truck with a blue canvas bag and four castors for narrow hotel service corridors and small guest floors",
+    model: "GU-108",
+    name: "GU-108 Compact Round Tube Linen Truck",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "linen-truck-yellow-canvas-gu-109.html",
+    img: "assets/img/products/linen-truck-yellow-canvas-gu-109/gu-109-linen-truck-yellow-canvas-brown-frame-white-background.jpg",
+    alt: "GU-109 linen truck with a yellow canvas bag on a brown round tube frame and four castors for hotel guest floor linen collection",
+    model: "GU-109",
+    name: "GU-109 Linen Truck with Yellow Canvas",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "foldable-x-frame-linen-truck-gu-110.html",
+    img: "assets/img/products/foldable-x-frame-linen-truck-gu-110/gu-110-foldable-x-frame-linen-truck-brown-canvas-white-background.jpg",
+    alt: "GU-110 foldable X-frame linen truck with a brown canvas bag and four castors for hotel guest floor linen collection and compact storage",
+    model: "GU-110",
+    name: "GU-110 Foldable X-Frame Linen Truck",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "192l-round-tube-linen-truck-gu-111.html",
+    img: "assets/img/products/192l-round-tube-linen-truck-gu-111/gu-111-192l-round-tube-linen-truck-yellow-canvas-white-background.jpg",
+    alt: "GU-111 192L round tube linen truck with a blue X frame, yellow canvas bag and four castors for high-volume hotel linen collection",
+    model: "GU-111",
+    name: "GU-111 192L Round Tube Linen Truck",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "plastic-linen-truck-gu-112.html",
+    img: "assets/img/products/plastic-linen-truck-gu-112/gu-112-plastic-linen-trucks-two-sizes-white-background.jpg",
+    alt: "GU-112A medium and GU-112B large plastic linen trucks with white poly tubs and four castors, labelled by model, for hotel linen collection",
+    model: "GU-112A / GU-112B",
+    name: "GU-112 Plastic Linen Truck",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
+  {
+    href: "steel-frame-laundry-cart-gu-113.html",
+    img: "assets/img/products/steel-frame-laundry-cart-gu-113/gu-113-steel-frame-laundry-carts-two-sizes-white-background.jpg",
+    alt: "GU-113A and GU-113B steel frame laundry carts with deep poly tubs and push handles, labelled by model, for hotel linen collection",
+    model: "GU-113A / GU-113B",
+    name: "GU-113 Steel Frame Laundry Cart",
+    group: "sc",
+    cat: "guest-room-service-cart",
+    parent: "guest-room-service-cart"
+  },
 ];
