@@ -1629,4 +1629,74 @@ window.FELI_PRODUCTS = [
     cat: "medical-cleaning-cart",
     parent: "medical-cleaning-cart"
   },
+  {
+    href: "jumbo-roll-tissue-dispenser-tb-101.html",
+    img: "assets/img/products/jumbo-roll-tissue-dispenser-tb-101/tb-101-jumbo-roll-tissue-dispensers-white-and-smoke-white-background.jpg",
+    alt: "TB-101A white and TB-101B smoke jumbo roll tissue dispensers for hotel bathrooms and public washrooms",
+    model: "TB-101A / TB-101B",
+    name: "TB-101 Jumbo Roll Tissue Dispenser",
+    group: "hs",
+    cat: "tissue-box",
+    parent: "tissue-box"
+  },
+  {
+    href: "wall-mounted-multifold-tissue-dispenser-tb-102.html",
+    img: "assets/img/products/wall-mounted-multifold-tissue-dispenser-tb-102/tb-102-multifold-tissue-dispensers-white-and-graphite-white-background.jpg",
+    alt: "TB-102A white and TB-102B graphite wall mounted multifold tissue dispensers for hotel washrooms and restaurant toilets",
+    model: "TB-102A / TB-102B",
+    name: "TB-102 Wall Mounted Multifold Tissue Dispenser",
+    group: "hs",
+    cat: "tissue-box",
+    parent: "tissue-box"
+  },
+  {
+    href: "round-jumbo-toilet-roll-dispenser-tb-103.html",
+    img: "assets/img/products/round-jumbo-toilet-roll-dispenser-tb-103/tb-103-round-jumbo-toilet-roll-dispensers-white-and-black-white-background.jpg",
+    alt: "TB-103A white and TB-103B black round jumbo toilet roll dispensers for high-traffic hotel and commercial washrooms",
+    model: "TB-103A / TB-103B",
+    name: "TB-103 Round Jumbo Toilet Roll Dispenser",
+    group: "hs",
+    cat: "tissue-box",
+    parent: "tissue-box"
+  },
+  {
+    href: "wall-mounted-facial-tissue-dispenser-tb-104.html",
+    img: "assets/img/products/wall-mounted-facial-tissue-dispenser-tb-104/tb-104-facial-tissue-dispensers-white-and-smoke-white-background.jpg",
+    alt: "TB-104A white and TB-104B smoke wall mounted facial tissue dispensers for hotel bedrooms and bathrooms",
+    model: "TB-104A / TB-104B",
+    name: "TB-104 Wall Mounted Facial Tissue Dispenser",
+    group: "hs",
+    cat: "tissue-box",
+    parent: "tissue-box"
+  },
+  {
+    href: "round-wall-mounted-tissue-dispenser-tb-105.html",
+    img: "assets/img/products/round-wall-mounted-tissue-dispenser-tb-105/tb-105-round-tissue-dispensers-white-and-black-white-background.jpg",
+    alt: "TB-105A white and TB-105B black round wall mounted tissue dispensers for hotel bathrooms and public washrooms",
+    model: "TB-105A / TB-105B",
+    name: "TB-105 Round Wall Mounted Tissue Dispenser",
+    group: "hs",
+    cat: "tissue-box",
+    parent: "tissue-box"
+  },
+  {
+    href: "stainless-steel-manual-soap-dispenser-di-101.html",
+    img: "assets/img/products/stainless-steel-manual-soap-dispenser-di-101/di-101-stainless-steel-manual-soap-dispenser-hotel-bathroom.jpg",
+    alt: "DI-101 brushed stainless steel manual soap dispenser with push pump for hotel bathrooms and commercial washrooms",
+    model: "DI-101",
+    name: "DI-101 Stainless Steel Manual Soap Dispenser",
+    group: "hs",
+    cat: "dispenser",
+    parent: "dispenser"
+  },
+  {
+    href: "stainless-steel-paper-towel-dispenser-di-102.html",
+    img: "assets/img/products/stainless-steel-paper-towel-dispenser-di-102/di-102-stainless-steel-paper-towel-dispenser-commercial-washroom.jpg",
+    alt: "DI-102 brushed stainless steel wall mounted paper towel dispenser with bottom delivery slot for hotel and commercial washrooms",
+    model: "DI-102",
+    name: "DI-102 Stainless Steel Paper Towel Dispenser",
+    group: "hs",
+    cat: "dispenser",
+    parent: "dispenser"
+  },
 ];
