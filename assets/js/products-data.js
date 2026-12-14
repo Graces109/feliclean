@@ -1499,4 +1499,34 @@ window.FELI_PRODUCTS = [
     cat: "multipurpose-cleaning-cart",
     parent: "multipurpose-cleaning-cart"
   },
+  {
+    href: "stainless-steel-restaurant-service-cart-re-101.html",
+    img: "assets/img/products/stainless-steel-restaurant-service-cart-re-101/re-101-stainless-steel-restaurant-service-carts-two-models-white-background.jpg",
+    alt: "RE-101A and RE-101B stainless steel restaurant service carts in three tiers with twin tubular handles, labelled by model, for restaurant table service and banquet clearing",
+    model: "RE-101A / RE-101B",
+    name: "RE-101 Stainless Steel Restaurant Service Cart",
+    group: "sc",
+    cat: "restaurant-service-cart",
+    parent: "restaurant-service-cart"
+  },
+  {
+    href: "restaurant-service-cart-with-bins-re-102.html",
+    img: "assets/img/products/restaurant-service-cart-with-bins-re-102/re-102-restaurant-service-carts-with-bins-three-models-white-background.jpg",
+    alt: "RE-102A, RE-102B and RE-102C stainless steel restaurant service carts with four removable plastic bins, labelled by model, for plate collection and table clearing",
+    model: "RE-102A / RE-102B / RE-102C",
+    name: "RE-102 Restaurant Service Cart with Bins",
+    group: "sc",
+    cat: "restaurant-service-cart",
+    parent: "restaurant-service-cart"
+  },
+  {
+    href: "plastic-restaurant-utility-cart-re-103.html",
+    img: "assets/img/products/plastic-restaurant-utility-cart-re-103/re-103-plastic-restaurant-utility-carts-two-models-white-background.jpg",
+    alt: "RE-103A and RE-103B plastic restaurant utility carts with three grey shelves and aluminium uprights, labelled by model, for bussing and table service",
+    model: "RE-103A / RE-103B",
+    name: "RE-103 Plastic Restaurant Utility Cart",
+    group: "sc",
+    cat: "restaurant-service-cart",
+    parent: "restaurant-service-cart"
+  },
 ];
