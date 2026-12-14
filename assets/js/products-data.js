@@ -1699,4 +1699,34 @@ window.FELI_PRODUCTS = [
     cat: "dispenser",
     parent: "dispenser"
   },
+  {
+    href: "plastic-crate-umbrella-stand-um-101.html",
+    img: "assets/img/products/plastic-crate-umbrella-stand-um-101/um-101-plastic-crate-umbrella-stand-hotel-lobby.jpg",
+    alt: "UM-101 plastic crate umbrella stand with chrome frame and castors for hotel lobby entrances",
+    model: "UM-101",
+    name: "UM-101 Plastic Crate Umbrella Stand",
+    group: "hs",
+    cat: "umbrella-stand",
+    parent: "umbrella-stand"
+  },
+  {
+    href: "stainless-steel-umbrella-stand-um-102.html",
+    img: "assets/img/products/stainless-steel-umbrella-stand-um-102/um-102-stainless-steel-umbrella-stands-two-sizes-white-background.jpg",
+    alt: "UM-102A and UM-102B stainless steel umbrella stands with drip trays for hotel lobbies and entrance halls",
+    model: "UM-102A / UM-102B",
+    name: "UM-102 Stainless Steel Umbrella Stand",
+    group: "hs",
+    cat: "umbrella-stand",
+    parent: "umbrella-stand"
+  },
+  {
+    href: "automatic-shoe-shine-machine-um-103.html",
+    img: "assets/img/products/automatic-shoe-shine-machine-um-103/um-103-automatic-shoe-shine-machines-yellow-and-black-white-background.jpg",
+    alt: "UM-103A yellow and UM-103B black automatic shoe shine machines for hotel lobbies and business centres",
+    model: "UM-103A / UM-103B",
+    name: "UM-103 Automatic Shoe Shine Machine",
+    group: "hs",
+    cat: "shoe-shine-machine",
+    parent: "shoe-shine-machine"
+  },
 ];
