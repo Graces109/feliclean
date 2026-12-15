@@ -30,8 +30,8 @@
   };
 
   // Curated models shown on the home page (newest / most representative)
-  var FEATURED = ['SD-102', 'BU-111', 'WR-110A / WR-110B', 'MSD-105',
-                  'BR-103', 'SQ-105', 'AP-101', 'FL-101'];
+  var FEATURED = ['SD-102', 'SW-107', 'VA-105', 'WR-102A / WR-102B / WR-102C',
+                  'MU-106A to MU-106E', 'PG-101', 'LO-107', 'PR-101'];
 
   document.addEventListener('DOMContentLoaded', function () {
     var idx = window.FELI_SEARCH || [];
