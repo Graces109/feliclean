@@ -2369,4 +2369,34 @@ window.FELI_PRODUCTS = [
     cat: "glass-scrape",
     parent: "glass-scrape"
   },
+  {
+    href: "bs-103-windproof-dustpan-broom-set-bs-103.html",
+    img: "assets/img/products/bs-103-windproof-dustpan-broom-set-bs-103/bs-103-dustpan-broom-set.jpg",
+    alt: "BS-103SET windproof dustpan and broom set in grey and black, with comb on the pan lip",
+    model: "BS-103",
+    name: "BS-103 Windproof Dustpan with Broom Set",
+    group: "ct",
+    cat: "broom-shovel",
+    parent: "broom-shovel"
+  },
+  {
+    href: "bs-104-dustpan-bs-104.html",
+    img: "assets/img/products/bs-104-dustpan-bs-104/bs-104-dustpan.jpg",
+    alt: "BS-104S plastic garbage shovel and BS-104SET windproof shovel with broom, 31 by 34 cm pan",
+    model: "BS-104",
+    name: "BS-104 Plastic Garbage Shovel",
+    group: "ct",
+    cat: "broom-shovel",
+    parent: "broom-shovel"
+  },
+  {
+    href: "bs-105-windproof-dustpan-bs-105.html",
+    img: "assets/img/products/bs-105-windproof-dustpan-bs-105/bs-105-dustpan-range.jpg",
+    alt: "BS-105A plastic garbage shovel, BS-105B and BS-105C plastic windproof dustpans and BS-105D iron windproof dustpan",
+    model: "BS-105",
+    name: "BS-105 Windproof Dustpan",
+    group: "ct",
+    cat: "broom-shovel",
+    parent: "broom-shovel"
+  },
 ];
