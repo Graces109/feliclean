@@ -5344,7 +5344,7 @@ section,
   .site-search.is-open {
     position: fixed;
     inset: 0;
-    z-index: 2090;
+    z-index: 10050;
     margin: 0;
     padding: 14px 16px 0;
     display: block;
