@@ -2041,8 +2041,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "standard-floor-mop-dl-101.html",
-    img: "assets/img/products/standard-floor-mop-dl-101/a-003-a-004-a-005-stainless-steel-mop-handles.jpg",
-    alt: "A-005, A-003 and A-004 stainless steel mop handles for DL-101 floor mops",
+    img: "assets/img/products/standard-floor-mop-dl-101/dl-101-dl-102-dl-103-standard-floor-mop-set.jpg",
+    alt: "DL-101 blue mop head, DL-102 pressing and DL-103 clamping standard floor mops with aluminum rods",
     model: "DL-101",
     name: "DL-101 Standard Floor Mop",
     group: "mo",
