@@ -2159,4 +2159,74 @@ window.FELI_PRODUCTS = [
     cat: "brush",
     parent: "brush"
   },
+  {
+    href: "steel-straight-sponge-squeegee-sq-101.html",
+    img: "assets/img/products/steel-straight-sponge-squeegee-sq-101/sq-101-composite-squeegee.jpg",
+    alt: "SQ-101A, SQ-101B and SQ-101C steel straight sponge squeegees in 45, 55 and 75 cm widths",
+    model: "SQ-101",
+    name: "SQ-101 Steel Straight Sponge Squeegee",
+    group: "ct",
+    cat: "stainless-steel-squeegee",
+    parent: "squeegee"
+  },
+  {
+    href: "steel-curved-sponge-squeegee-sq-102.html",
+    img: "assets/img/products/steel-curved-sponge-squeegee-sq-102/sq-102-composite-squeegee.jpg",
+    alt: "SQ-102A and SQ-102B curved steel sponge squeegees in 55 and 75 cm widths for floor water",
+    model: "SQ-102",
+    name: "SQ-102 Steel Curved Sponge Squeegee",
+    group: "ct",
+    cat: "stainless-steel-squeegee",
+    parent: "squeegee"
+  },
+  {
+    href: "plastic-sponge-squeegee-sq-103.html",
+    img: "assets/img/products/plastic-sponge-squeegee-sq-103/sq-103-composite-squeegee.jpg",
+    alt: "SQ-103A, SQ-103B and SQ-103C plastic sponge squeegees in 45, 55 and 75 cm for washdown",
+    model: "SQ-103",
+    name: "SQ-103 Plastic Sponge Squeegee",
+    group: "ct",
+    cat: "plastic-squeegee",
+    parent: "squeegee"
+  },
+  {
+    href: "plastic-sponge-squeegee-head-sq-104.html",
+    img: "assets/img/products/plastic-sponge-squeegee-head-sq-104/sq-104-composite-squeegee.jpg",
+    alt: "SQ-104A, SQ-104B and SQ-104C plastic sponge squeegees with replaceable blade and screw end caps, 45 to 75 cm",
+    model: "SQ-104",
+    name: "SQ-104 Plastic Sponge Squeegee with Replaceable Blade",
+    group: "ct",
+    cat: "plastic-squeegee",
+    parent: "squeegee"
+  },
+  {
+    href: "steel-straight-rubber-squeegee-sq-105.html",
+    img: "assets/img/products/steel-straight-rubber-squeegee-sq-105/sq-105-composite-squeegee.jpg",
+    alt: "SQ-105A, SQ-105B and SQ-105C steel straight rubber squeegees in 45, 55 and 75 cm",
+    model: "SQ-105",
+    name: "SQ-105 Steel Straight Rubber Squeegee",
+    group: "ct",
+    cat: "stainless-steel-squeegee",
+    parent: "squeegee"
+  },
+  {
+    href: "steel-curved-rubber-squeegee-sq-106.html",
+    img: "assets/img/products/steel-curved-rubber-squeegee-sq-106/sq-106-composite-squeegee.jpg",
+    alt: "SQ-106A and SQ-106B curved steel rubber squeegees in 55 and 75 cm for concrete floors",
+    model: "SQ-106",
+    name: "SQ-106 Steel Curved Rubber Squeegee",
+    group: "ct",
+    cat: "stainless-steel-squeegee",
+    parent: "squeegee"
+  },
+  {
+    href: "stainless-steel-water-pusher-sq-107.html",
+    img: "assets/img/products/stainless-steel-water-pusher-sq-107/sq-107a-sq-107b-water-pusher.jpg",
+    alt: "SQ-107A stainless steel water pusher 135 cm and SQ-107B aluminium water pusher 150 cm",
+    model: "SQ-107",
+    name: "SQ-107 Water Pusher",
+    group: "ct",
+    cat: "squeegee",
+    parent: "squeegee"
+  },
 ];
