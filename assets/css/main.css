@@ -5490,3 +5490,12 @@ section,
 /* keep the model count pinned to the bottom of the growing description block */
 .services .service-item > p { display: flex; flex-direction: column; }
 .services .service-item > p .line-meta { margin-top: auto; padding-top: 10px; }
+/* no empty band inside the product-line cards: the model list takes the slack,
+   the "View Products" link stays pinned to the bottom */
+.services .service-item > p { flex: 0 0 auto; }
+.services .service-item > p .line-meta { margin-top: 10px; padding-top: 0; }
+.services .service-item .product-list { flex: 1 1 auto; }
+/* each product-line card ends where its content ends (no stretched blank areas) */
+.services .row { align-items: flex-start; }
+.services .service-item { height: auto; }
+.services .service-item .product-list { flex: 0 0 auto; }
