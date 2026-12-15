@@ -2359,4 +2359,14 @@ window.FELI_PRODUCTS = [
     cat: "aluminum-telescopic-pole",
     parent: "aluminum-telescopic-pole"
   },
+  {
+    href: "gs-113-long-glass-scraper-gs-113.html",
+    img: "assets/img/products/gs-113-long-glass-scraper-gs-113/gs-113-scraper.jpg",
+    alt: "GS-113 long glass scraper, 42 in / 105 cm, black and blue colour options",
+    model: "GS-113",
+    name: "GS-113 Long Glass Scraper",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
 ];
