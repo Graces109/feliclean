@@ -2080,26 +2080,6 @@ window.FELI_PRODUCTS = [
     parent: "pick-up-tools"
   },
   {
-    href: "short-handled-broom-bs-101.html",
-    img: "assets/img/products/short-handled-broom-bs-101/bs-101a-bs-101b-bs-101c-broom.jpg",
-    alt: "BS-101A broom with dustpan, BS-101B hard bristle broom and BS-101C small broom for indoor sweeping",
-    model: "BS-101",
-    name: "BS-101 Broom",
-    group: "mo",
-    cat: "brush",
-    parent: "brush"
-  },
-  {
-    href: "long-handled-broom-bs-102.html",
-    img: "assets/img/products/long-handled-broom-bs-102/bs-102a-bs-102b-bs-102c-long-handled-broom.jpg",
-    alt: "BS-102A general long handled broom, BS-102B hard bristle big broom and BS-102C soft bristle big broom",
-    model: "BS-102",
-    name: "BS-102 Long Handled Broom",
-    group: "mo",
-    cat: "brush",
-    parent: "brush"
-  },
-  {
     href: "floor-brush-br-101.html",
     img: "assets/img/products/floor-brush-br-101/br-101-floor-brush-with-handle.jpg",
     alt: "BR-101 floor brush with handle in red, black and blue for sweeping hard floors",
@@ -2368,6 +2348,26 @@ window.FELI_PRODUCTS = [
     group: "ct",
     cat: "glass-scrape",
     parent: "glass-scrape"
+  },
+  {
+    href: "short-handled-broom-bs-101.html",
+    img: "assets/img/products/short-handled-broom-bs-101/bs-101a-bs-101b-bs-101c-broom.jpg",
+    alt: "BS-101A broom with dustpan, BS-101B hard bristle broom and BS-101C small broom for indoor sweeping",
+    model: "BS-101",
+    name: "BS-101 Broom",
+    group: "ct",
+    cat: "broom-shovel",
+    parent: "broom-shovel"
+  },
+  {
+    href: "long-handled-broom-bs-102.html",
+    img: "assets/img/products/long-handled-broom-bs-102/bs-102a-bs-102b-bs-102c-long-handled-broom.jpg",
+    alt: "BS-102A general long handled broom, BS-102B hard bristle big broom and BS-102C soft bristle big broom",
+    model: "BS-102",
+    name: "BS-102 Long Handled Broom",
+    group: "ct",
+    cat: "broom-shovel",
+    parent: "broom-shovel"
   },
   {
     href: "bs-103-windproof-dustpan-broom-set-bs-103.html",
