@@ -2001,8 +2001,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "microfiber-flat-mop-fl-102.html",
-    img: "assets/img/products/microfiber-flat-mop-fl-102/fl-102-microfiber-flat-mop-42-cm.jpg",
-    alt: "FL-102 42 cm microfiber flat mop with swivel head and washable pad for hard floors",
+    img: "assets/img/products/microfiber-flat-mop-fl-102/fl-102a-42-cm-microfiber-flat-mop-with-handle.jpg",
+    alt: "FL-102A 42 cm microfiber flat mop with handle for hotel rooms and corridors",
     model: "FL-102",
     name: "FL-102 Microfiber Flat Mop",
     group: "mo",
