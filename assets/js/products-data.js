@@ -2354,7 +2354,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/short-handled-broom-bs-101/bs-101a-bs-101b-bs-101c-broom.jpg",
     alt: "BS-101A broom with dustpan, BS-101B hard bristle broom and BS-101C small broom for indoor sweeping",
     model: "BS-101",
-    name: "BS-101 Broom",
+    name: "BS-101 Small Size Broom",
     group: "ct",
     cat: "broom-shovel",
     parent: "broom-shovel"
@@ -2364,7 +2364,7 @@ window.FELI_PRODUCTS = [
     img: "assets/img/products/long-handled-broom-bs-102/bs-102a-bs-102b-bs-102c-long-handled-broom.jpg",
     alt: "BS-102A general long handled broom, BS-102B hard bristle big broom and BS-102C soft bristle big broom",
     model: "BS-102",
-    name: "BS-102 Long Handled Broom",
+    name: "BS-102 Large Long Handled Broom",
     group: "ct",
     cat: "broom-shovel",
     parent: "broom-shovel"
