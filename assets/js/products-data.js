@@ -1989,4 +1989,74 @@ window.FELI_PRODUCTS = [
     cat: "lobby-mop",
     parent: "lobby-mop"
   },
+  {
+    href: "aluminum-flat-mop-fl-101.html",
+    img: "assets/img/products/aluminum-flat-mop-fl-101/fl-101-aluminum-flat-mop-43-and-63-cm.jpg",
+    alt: "FL-101 aluminum flat mop in 43 cm and 63 cm widths for commercial floor cleaning",
+    model: "FL-101",
+    name: "FL-101 Aluminum Flat Mop",
+    group: "mo",
+    cat: "flat-mop",
+    parent: "flat-mop"
+  },
+  {
+    href: "microfiber-flat-mop-fl-102.html",
+    img: "assets/img/products/microfiber-flat-mop-fl-102/fl-102-microfiber-flat-mop-42-cm.jpg",
+    alt: "FL-102 42 cm microfiber flat mop with swivel head and washable pad for hard floors",
+    model: "FL-102",
+    name: "FL-102 Microfiber Flat Mop",
+    group: "mo",
+    cat: "flat-mop",
+    parent: "flat-mop"
+  },
+  {
+    href: "standard-pressing-mop-pr-101.html",
+    img: "assets/img/products/standard-pressing-mop-pr-101/pr-101-pr-102-standard-pressing-mop.jpg",
+    alt: "PR-101 white and PR-102 blue standard pressing mop with press plate and wooden handle",
+    model: "PR-101",
+    name: "PR-101 Standard Pressing Mop",
+    group: "mo",
+    cat: "pressing-mop",
+    parent: "pressing-mop"
+  },
+  {
+    href: "standard-mop-head-mh-101.html",
+    img: "assets/img/products/standard-mop-head-mh-101/mh-101-standard-mop-head-5-colours.jpg",
+    alt: "MH-101 cotton mop head in white, yellow, green, blue and red for colour coded cleaning",
+    model: "MH-101",
+    name: "MH-101 Standard Mop Head",
+    group: "mo",
+    cat: "mop-head",
+    parent: "mop-head"
+  },
+  {
+    href: "mop-head-mh-102.html",
+    img: "assets/img/products/mop-head-mh-102/mh-102-mop-head-range-luxury-b-pressing.jpg",
+    alt: "MH-102 replacement mop head range: luxury, b-mop and pressing heads for commercial mops",
+    model: "MH-102",
+    name: "MH-102 Mop Head Range",
+    group: "mo",
+    cat: "mop-head",
+    parent: "mop-head"
+  },
+  {
+    href: "standard-floor-mop-dl-101.html",
+    img: "assets/img/products/standard-floor-mop-dl-101/dl-101-dl-102-dl-103-standard-floor-mop.jpg",
+    alt: "DL-101 mop head, DL-102 pressing and DL-103 clamping standard floor mops with aluminum rods",
+    model: "DL-101",
+    name: "DL-101 Standard Floor Mop",
+    group: "mo",
+    cat: "floor-mop",
+    parent: "floor-mop"
+  },
+  {
+    href: "luxury-floor-mop-dl-104.html",
+    img: "assets/img/products/luxury-floor-mop-dl-104/dl-104-dl-105-dl-106-luxury-floor-mop.jpg",
+    alt: "DL-104 mop head, DL-105 pressing and DL-106 clamping luxury floor mops with golden rods",
+    model: "DL-104",
+    name: "DL-104 Luxury Floor Mop",
+    group: "mo",
+    cat: "floor-mop",
+    parent: "floor-mop"
+  },
 ];
