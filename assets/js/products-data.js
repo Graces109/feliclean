@@ -2229,4 +2229,134 @@ window.FELI_PRODUCTS = [
     cat: "squeegee",
     parent: "squeegee"
   },
+  {
+    href: "gs-101-window-washer-gs-101.html",
+    img: "assets/img/products/gs-101-window-washer-gs-101/gs-101-washer.jpg",
+    alt: "GS-101A, GS-101B and GS-101C microfiber window washers in 35, 40 and 45 cm with black and blue handles",
+    model: "GS-101",
+    name: "GS-101 Window Washer",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-102-window-washer-gs-102.html",
+    img: "assets/img/products/gs-102-window-washer-gs-102/gs-102-washer.jpg",
+    alt: "GS-102A, GS-102B and GS-102C blue microfiber window washers in 35, 40 and 45 cm",
+    model: "GS-102",
+    name: "GS-102 Window Washer, Blue Sleeve",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-103-refill-cotton-gs-103.html",
+    img: "assets/img/products/gs-103-refill-cotton-gs-103/gs-103-refill.jpg",
+    alt: "GS-103A, GS-103B and GS-103C refill cotton sleeves in white and blue, 35, 40 and 45 cm",
+    model: "GS-103",
+    name: "GS-103 Refill Cotton Sleeve",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-105-window-washer-gs-105.html",
+    img: "assets/img/products/gs-105-window-washer-gs-105/gs-105-washer.jpg",
+    alt: "GS-105A, GS-105B and GS-105C black microfiber window washers in 35, 40 and 45 cm",
+    model: "GS-105",
+    name: "GS-105 Window Washer, Black Sleeve",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-106-window-washer-gs-106.html",
+    img: "assets/img/products/gs-106-window-washer-gs-106/gs-106-washer.jpg",
+    alt: "GS-106A, GS-106B and GS-106C black-head window washers in 35, 40 and 45 cm",
+    model: "GS-106",
+    name: "GS-106 Window Washer, Black Head",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-107-glass-scraper-gs-107.html",
+    img: "assets/img/products/gs-107-glass-scraper-gs-107/gs-107-scraper.jpg",
+    alt: "GS-107A, GS-107B and GS-107C T-handle glass scrapers with 180 degree rotating head, 35 to 45 cm",
+    model: "GS-107",
+    name: "GS-107 T-Handle Glass Scraper, Rotatable",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-108-window-washer-gs-108.html",
+    img: "assets/img/products/gs-108-window-washer-gs-108/gs-108-washer.jpg",
+    alt: "GS-108A, GS-108B and GS-108C window washers with yellow handle and white microfiber sleeve, 35 to 45 cm",
+    model: "GS-108",
+    name: "GS-108 Window Washer, Yellow Handle",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-109-glass-scraper-gs-109.html",
+    img: "assets/img/products/gs-109-glass-scraper-gs-109/gs-109-scraper.jpg",
+    alt: "GS-109A, GS-109B, GS-109C and GS-109D stainless steel glass scrapers in 25, 35, 40 and 45 cm",
+    model: "GS-109",
+    name: "GS-109 Stainless T-Handle Glass Scraper",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-110-glass-scraper-gs-110.html",
+    img: "assets/img/products/gs-110-glass-scraper-gs-110/gs-110-scraper.jpg",
+    alt: "GS-110A, GS-110B, GS-110C and GS-110D glass scrapers with moulded head in 25 to 45 cm",
+    model: "GS-110",
+    name: "GS-110 Glass Scraper with Injection Head",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-111-glass-scraper-gs-111.html",
+    img: "assets/img/products/gs-111-glass-scraper-gs-111/gs-111-scraper.jpg",
+    alt: "GS-111A, GS-111B, GS-111C and GS-111D slim frame glass scrapers in 25 to 45 cm",
+    model: "GS-111",
+    name: "GS-111 Glass Scraper, Slim Frame",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "gs-112-glass-scraper-gs-112.html",
+    img: "assets/img/products/gs-112-glass-scraper-gs-112/gs-112-scraper.jpg",
+    alt: "GS-112A, GS-112B, GS-112C and GS-112D rotating head glass scrapers in 25 to 45 cm",
+    model: "GS-112",
+    name: "GS-112 Glass Scraper, Rotatable Head",
+    group: "ct",
+    cat: "glass-scrape",
+    parent: "glass-scrape"
+  },
+  {
+    href: "aluminium-telescopic-pole-ap-101.html",
+    img: "assets/img/products/aluminium-telescopic-pole-ap-101/ap-101-ap-120-pole-range.jpg",
+    alt: "AP-101 to AP-114 aluminium telescopic poles in black, blue, turquoise, yellow, silver and gold, 0.6 to 9 m",
+    model: "AP-101",
+    name: "AP-101 Aluminium Telescopic Pole",
+    group: "ct",
+    cat: "aluminum-telescopic-pole",
+    parent: "aluminum-telescopic-pole"
+  },
+  {
+    href: "stainless-steel-splicing-pole-ap-115.html",
+    img: "assets/img/products/stainless-steel-splicing-pole-ap-115/ap-101-ap-120-pole-range.jpg",
+    alt: "AP-115 to AP-120 stainless steel splicing poles with cast heads for wet mops, dust mops and squeegees",
+    model: "AP-115",
+    name: "AP-115 Stainless Steel Splicing Pole",
+    group: "ct",
+    cat: "aluminum-telescopic-pole",
+    parent: "aluminum-telescopic-pole"
+  },
 ];
