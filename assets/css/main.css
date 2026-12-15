@@ -5455,3 +5455,38 @@ section,
   .search-page-form { flex-direction: column; align-items: stretch; }
   .search-page-form button { width: 100%; }
 }
+
+/* ===== Home page: product-line counts + featured grid ===== */
+.line-meta {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .4px;
+  color: #6b7785;
+  text-transform: uppercase;
+}
+.line-meta strong { color: #16a34a; font-weight: 700; }
+
+.featured.section { padding: 84px 0 70px; }
+.featured .section-title { margin-bottom: 42px; }
+.featured-grid { margin-bottom: 34px; }
+.featured-cta { text-align: center; }
+.featured-cta .btn-primary { display: inline-flex; align-items: center; gap: 8px; }
+
+@media (min-width: 1200px) {
+  .featured-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 991px) {
+  .featured-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 767px) {
+  .featured-grid { grid-template-columns: repeat(2, 1fr); }
+  .featured.section { padding: 60px 0 50px; }
+}
+@media (max-width: 420px) {
+  .featured-grid { grid-template-columns: 1fr; }
+}
+/* keep the model count pinned to the bottom of the growing description block */
+.services .service-item > p { display: flex; flex-direction: column; }
+.services .service-item > p .line-meta { margin-top: auto; padding-top: 10px; }
