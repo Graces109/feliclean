@@ -1991,8 +1991,8 @@ window.FELI_PRODUCTS = [
   },
   {
     href: "aluminum-flat-mop-fl-101.html",
-    img: "assets/img/products/aluminum-flat-mop-fl-101/fl-101-aluminum-flat-mop-43-and-63-cm.jpg",
-    alt: "FL-101 aluminum flat mop in 43 cm and 63 cm widths for commercial floor cleaning",
+    img: "assets/img/products/aluminum-flat-mop-fl-101/fl-101a-43-cm-aluminum-flat-mop-with-handle.jpg",
+    alt: "FL-101A 17 inch (43 cm) aluminum flat mop with swivel head for hotel corridors",
     model: "FL-101",
     name: "FL-101 Aluminum Flat Mop",
     group: "mo",
