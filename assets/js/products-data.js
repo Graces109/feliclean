@@ -2059,4 +2059,104 @@ window.FELI_PRODUCTS = [
     cat: "floor-mop",
     parent: "floor-mop"
   },
+  {
+    href: "clip-jt-101-102-103.html",
+    img: "assets/img/products/clip-jt-101-102-103/jt-101-jt-102-jt-103-floor-mop-clip.jpg",
+    alt: "JT-101 standard drag clip, JT-102 compression clip and JT-103 clamping clamp for dust mop frames",
+    model: "JT-101",
+    name: "JT-101 Mop Clip",
+    group: "mo",
+    cat: "clip",
+    parent: "clip"
+  },
+  {
+    href: "pick-up-tools-pu-101.html",
+    img: "assets/img/products/pick-up-tools-pu-101/pu-101a-pu-101b-pu-101c-pick-up-tool.jpg",
+    alt: "PU-101A 100 cm, PU-101B 70 cm and PU-101C 40 cm pick up tools for litter and rubbish collection",
+    model: "PU-101",
+    name: "PU-101 Pick Up Tool",
+    group: "mo",
+    cat: "pick-up-tools",
+    parent: "pick-up-tools"
+  },
+  {
+    href: "short-handled-broom-bs-101.html",
+    img: "assets/img/products/short-handled-broom-bs-101/bs-101a-bs-101b-bs-101c-broom.jpg",
+    alt: "BS-101A broom with dustpan, BS-101B hard bristle broom and BS-101C small broom for indoor sweeping",
+    model: "BS-101",
+    name: "BS-101 Broom",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
+  {
+    href: "long-handled-broom-bs-102.html",
+    img: "assets/img/products/long-handled-broom-bs-102/bs-102a-bs-102b-bs-102c-long-handled-broom.jpg",
+    alt: "BS-102A general long handled broom, BS-102B hard bristle big broom and BS-102C soft bristle big broom",
+    model: "BS-102",
+    name: "BS-102 Long Handled Broom",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
+  {
+    href: "floor-brush-br-101.html",
+    img: "assets/img/products/floor-brush-br-101/br-101-floor-brush-with-handle.jpg",
+    alt: "BR-101 floor brush with handle in red, black and blue for sweeping hard floors",
+    model: "BR-101",
+    name: "BR-101 Floor Brush",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
+  {
+    href: "floor-brush-br-102.html",
+    img: "assets/img/products/floor-brush-br-102/br-102a-br-102b-br-102c-floor-brush.jpg",
+    alt: "BR-102A 30 cm, BR-102B 45 cm and BR-102C 60 cm wide floor brushes for sweeping large hard floors",
+    model: "BR-102",
+    name: "BR-102 Floor Brush",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
+  {
+    href: "floor-brush-br-103.html",
+    img: "assets/img/products/floor-brush-br-103/br-103a-br-103b-br-103c-br-103d-floor-brush.jpg",
+    alt: "BR-103 complete floor brush with BR-103A, BR-103B, BR-103C and BR-103D replacement brush heads",
+    model: "BR-103",
+    name: "BR-103 Floor Brush",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
+  {
+    href: "floor-brush-rod-br-104.html",
+    img: "assets/img/products/floor-brush-rod-br-104/br-104a-br-104b-floor-brush-rod.jpg",
+    alt: "BR-104A 150 cm black floor brush rod and BR-104B 124 cm silver floor brush rod",
+    model: "BR-104",
+    name: "BR-104 Floor Brush Rod",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
+  {
+    href: "water-flow-brush-br-105.html",
+    img: "assets/img/products/water-flow-brush-br-105/br-105-water-flow-brush.jpg",
+    alt: "BR-105 telescopic water flow brush for cleaning high walls and glass curtain walls from the floor",
+    model: "BR-105",
+    name: "BR-105 Water Flow Brush",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
+  {
+    href: "cleaning-brush-br-106.html",
+    img: "assets/img/products/cleaning-brush-br-106/br-106-cleaning-brush.jpg",
+    alt: "BR-106 long handled cleaning brush with narrow head for radiators, skirting and gaps under counters",
+    model: "BR-106",
+    name: "BR-106 Cleaning Brush",
+    group: "mo",
+    cat: "brush",
+    parent: "brush"
+  },
 ];
