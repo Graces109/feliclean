@@ -9,6 +9,10 @@
     var grid = document.getElementById('prodGrid');
     if (!grid) return;
 
+    // The grid is pre-rendered in the static HTML (so crawlers see every link
+    // without JavaScript); rebuild it from the registry for filtering/paging.
+    grid.innerHTML = '';
+
     var navLinks = Array.prototype.slice.call(document.querySelectorAll('.cat-nav-link'));
     var pagination = document.getElementById('prodPagination');
     var emptyNote = document.getElementById('prodEmpty');

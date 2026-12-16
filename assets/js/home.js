@@ -56,14 +56,12 @@
       el.innerHTML = '<strong>' + (perGroup[g] || 0) + '</strong> models in the catalogue';
     });
 
-    // About stats
+    // About stats: plain text numbers in the static HTML (no count-up animation,
+    // so search engines and no-JS visitors always read the real values)
     var totalEl = document.querySelector('[data-stat="models"]');
-    if (totalEl) {
-      totalEl.setAttribute('data-purecounter-end', idx.length);
-      totalEl.setAttribute('data-purecounter-start', '0');
-    }
+    if (totalEl) totalEl.textContent = idx.length;
     var catEl = document.querySelector('[data-stat="categories"]');
-    if (catEl) catEl.setAttribute('data-purecounter-end', Object.keys(perCat).length);
+    if (catEl) catEl.textContent = Object.keys(perCat).length;
 
     // Inline mentions like "234 models"
     document.querySelectorAll('[data-count="models"]').forEach(function (el) {
