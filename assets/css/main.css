@@ -5510,3 +5510,11 @@ section,
 /* Language switcher */
 .navmenu .lang-switch .active-lang { color: #16a34a; font-weight: 600; }
 .navmenu .lang-switch .bi-globe2 { margin-right: 2px; }
+/* Desktop header: language switcher sits after Download with a gap of two nav icons (2 x 12px = 24px);
+   its dropdown opens right-aligned so it never overflows the viewport */
+@media (min-width: 1200px) {
+  .navmenu li.nav-download > a { padding-right: 0; }
+  .navmenu li.lang-switch { margin-left: 24px; }
+  .navmenu li.lang-switch > a { padding-left: 0; }
+  .navmenu li.lang-switch > ul { left: auto; right: 0; }
+}
