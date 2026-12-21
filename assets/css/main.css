@@ -1254,6 +1254,13 @@ section,
   color: var(--contrast-color);
 }
 
+.services .service-item .service-icon img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  display: block;
+}
+
 .services .service-item h3 {
   font-size: 24px;
   font-weight: 300;
@@ -1386,6 +1393,11 @@ section,
 
   .services .service-item .service-icon i {
     font-size: 28px;
+  }
+
+  .services .service-item .service-icon img {
+    width: 44px;
+    height: 44px;
   }
 
   .services .service-item h3 {
