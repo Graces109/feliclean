@@ -41,6 +41,7 @@
       card.href = p.href;
       card.setAttribute('data-cat', p.cat);
       card.setAttribute('data-parent', p.parent || p.cat);
+      card.setAttribute('data-group', p.group);
 
       var imgWrap = document.createElement('div');
       imgWrap.className = 'prod-card-img';
@@ -75,6 +76,9 @@
 
     function matches(c) {
       if (currentFilter === 'all') return true;
+      if (currentFilter.indexOf('group:') === 0) {
+        return c.getAttribute('data-group') === currentFilter.slice(6);
+      }
       return c.getAttribute('data-cat') === currentFilter ||
              c.getAttribute('data-parent') === currentFilter;
     }
@@ -87,6 +91,14 @@
       // Sync active highlight
       navLinks.forEach(function (l) {
         l.classList.toggle('active', l.getAttribute('data-filter') === currentFilter);
+      });
+      document.querySelectorAll('.cat-group').forEach(function (g) {
+        var gb = g.querySelector('.cat-toggle');
+        if (!gb) return;
+        var grp = g.getAttribute('data-group');
+        var active = currentFilter === 'group:' + grp ||
+                     (scope !== 'all' && grp === scope && currentFilter === 'all');
+        gb.classList.toggle('group-active', active);
       });
       var list = filteredCards();
       var totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
@@ -175,6 +187,18 @@
           group.classList.add('open');
           btn.setAttribute('aria-expanded', 'true');
         }
+        // Clicking a first-level product line shows every product in that line:
+        // on another line's page, jump to that line's dedicated list page;
+        // on products.html, filter the grid to that group; on its own page, clear sub-filters.
+        var grp = group.getAttribute('data-group');
+        if (!grp) return;
+        if (scope !== 'all' && grp !== scope && GROUP_PAGES[grp]) {
+          location.href = GROUP_PAGES[grp];
+          return;
+        }
+        currentFilter = scope === 'all' ? 'group:' + grp : 'all';
+        currentPage = 1;
+        render();
       });
     });
   });

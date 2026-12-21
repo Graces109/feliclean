@@ -4564,6 +4564,7 @@ section,
   transition: background .18s ease, color .18s ease;
 }
 .cat-toggle:hover { background: #f3f7f4; color: #16a34a; }
+.cat-toggle.group-active { color: #16a34a; }
 .cat-group.open > .cat-toggle { background: #16a34a; color: #fff; }
 .cat-arrow { font-size: 13px; margin-left: 8px; transition: transform .2s ease; }
 .cat-group.open > .cat-toggle .cat-arrow { transform: rotate(180deg); }
