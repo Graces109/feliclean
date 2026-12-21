@@ -15,9 +15,20 @@
 
     var navLinks = Array.prototype.slice.call(document.querySelectorAll('.cat-nav-link'));
     var pagination = document.getElementById('prodPagination');
-    var emptyNote = document.getElementById('prodEmpty');
+    // Older markup nested id="prodEmpty" inside class, so fall back to the class selector
+    var emptyNote = document.getElementById('prodEmpty') || document.querySelector('.cat-empty-note');
 
     var scope = grid.getAttribute('data-scope-group') || 'all';
+    // First-level group -> its dedicated list page (used when a sidebar category
+    // from another product line is clicked on a scoped page).
+    var GROUP_PAGES = {
+      eq: 'cleaning-equipment.html',
+      pl: 'plastic.html',
+      sc: 'service-cart.html',
+      ct: 'cleaning-tools.html',
+      mo: 'mop.html',
+      hs: 'hotel-supplies.html'
+    };
     var allProducts = window.FELI_PRODUCTS || [];
     var scoped = scope === 'all'
       ? allProducts.slice()
@@ -127,9 +138,22 @@
 
     navLinks.forEach(function (link) {
       link.addEventListener('click', function () {
+        var filter = link.getAttribute('data-filter');
+        // On a scoped list page (e.g. cleaning-equipment.html) the sidebar still
+        // lists categories of every product line. Cards are only rendered for the
+        // current line, so filtering another line's category here would show an
+        // empty grid. Jump to that line's list page with the category anchor instead.
+        if (scope !== 'all') {
+          var grpEl = link.closest('.cat-group');
+          var grp = grpEl ? grpEl.getAttribute('data-group') : null;
+          if (grp && grp !== scope && GROUP_PAGES[grp]) {
+            location.href = GROUP_PAGES[grp] + '#' + filter;
+            return;
+          }
+        }
         navLinks.forEach(function (l) { l.classList.remove('active'); });
         link.classList.add('active');
-        currentFilter = link.getAttribute('data-filter');
+        currentFilter = filter;
         currentPage = 1;
         render();
       });
