@@ -5507,3 +5507,6 @@ section,
 .services .row { align-items: flex-start; }
 .services .service-item { height: auto; }
 .services .service-item .product-list { flex: 0 0 auto; }
+/* Language switcher */
+.navmenu .lang-switch .active-lang { color: #16a34a; font-weight: 600; }
+.navmenu .lang-switch .bi-globe2 { margin-right: 2px; }
